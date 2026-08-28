@@ -90,13 +90,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "081a1448-9b69-482f-a331-597e14b907f2")
-		(at 36.5 36.7)
+		(at 119.28 90.17 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C20"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "4b18fa49-04f7-4688-8eb4-0a99e4fb5732")
+			(uuid "db0c057c-b8a2-4694-8177-c62c5bf513f1")
 			(effects
 				(font
 					(size 1 1)
@@ -105,9 +105,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "af842e7c-fe5d-4db9-8a56-0c9953db0f0e")
+			(uuid "a2af0286-2e79-4070-82f5-1706afb67826")
 			(effects
 				(font
 					(size 1 1)
@@ -116,10 +116,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7b438400-3e94-4749-b54a-22527eac2fb5")
+			(uuid "3c8953f5-7ccd-4da7-b082-0d0c4cd395ca")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -127,10 +127,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b571b66e-4a9b-40a0-85a4-87f9c3fcae3f")
+			(uuid "8e0c195d-ffe7-46d8-b0b7-448edcdec477")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -140,14 +140,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "825240fd-82a1-4bf7-8954-68a6dc4c82c1")
+			(uuid "a3672b15-9ef9-4b92-a435-e1bd8645bc78")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -160,6 +160,16 @@
 			(uuid "e875b08d-ab53-4255-9f61-f9eab8fe03c3")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "825240fd-82a1-4bf7-8954-68a6dc4c82c1")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -168,16 +178,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "6304182d-c7ee-4d22-958c-01bd5c1a6631")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a3672b15-9ef9-4b92-a435-e1bd8645bc78")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -202,7 +202,7 @@
 			(uuid "afc79b0d-fded-4d71-a680-966762782ca0")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -211,7 +211,7 @@
 			(uuid "f41d00a4-d31b-4236-8b7f-999755b52b58")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -224,13 +224,13 @@
 	(footprint "CP_Radial_D5.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "0a677003-58ad-423a-9b60-89430e067cb6")
-		(at 2.79 67.5)
+		(at 89.214888 130.81)
 		(descr "CP, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=7mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.00mm diameter 5mm height 7mm Electrolytic Capacitor")
 		(property "Reference" "C41"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "53f08139-5ef1-4e23-ac50-7098f0f7505b")
+			(uuid "ad490b69-2ed9-4095-98c2-8c03896237dc")
 			(effects
 				(font
 					(size 1 1)
@@ -241,7 +241,7 @@
 		(property "Value" "47u 25V"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "9296e3fb-b535-4de6-b010-c126824f29d3")
+			(uuid "af154509-c9d7-48c1-a855-640cb59a995f")
 			(effects
 				(font
 					(size 1 1)
@@ -253,7 +253,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b3937ec1-0f88-4fa7-9e94-9df4a8dffc61")
+			(uuid "e1412bf8-6451-4bf4-a334-d6e3a9024b14")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -264,7 +264,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0104ba3f-aed5-4b7a-a9e9-c0c7daebfffd")
+			(uuid "b560df30-d697-4d5d-940b-49ec04ad8f63")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1574,13 +1574,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "1a6edb5c-7205-4935-a1ed-765da9f17f87")
-		(at 57.62 42)
+		(at 128.435 102.47)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C1"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "3dfca782-7090-4bb7-adef-f99046208a4a")
+			(uuid "8d897adc-19a3-4ed5-8ff4-3d99d799d39c")
 			(effects
 				(font
 					(size 1 1)
@@ -1591,7 +1591,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "a9b1bb1e-bb1a-4aee-bcb9-30f3fbc6c833")
+			(uuid "6dd33320-b25e-48e0-babd-3c5d6073e13c")
 			(effects
 				(font
 					(size 1 1)
@@ -1603,7 +1603,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8fb28724-5abf-46f0-9444-86dd55562701")
+			(uuid "72d6bc1c-2ab0-4866-a525-033c3adde9d6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1614,7 +1614,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d7885e34-22b4-4cd1-9268-170f3264f02f")
+			(uuid "00bb6dcc-ddf2-4637-a3db-36f49a3bfa83")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1713,13 +1713,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "20e9368e-044a-4dbb-b347-6ae08712f6f3")
-		(at 22 17)
+		(at 93.52 76.835)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C27"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "0eb3e37e-7fbe-4b2d-b165-11ee78497dab")
+			(uuid "08951fc6-65b8-4430-8e32-1c4acd36f9a8")
 			(effects
 				(font
 					(size 1 1)
@@ -1730,7 +1730,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "6916d253-5fc3-4a0c-a19d-a5837926a69b")
+			(uuid "a0f1a883-ef13-4de3-be49-86d834b01d3b")
 			(effects
 				(font
 					(size 1 1)
@@ -1742,7 +1742,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8af6f206-351d-446d-a0db-d4e7daebc1d2")
+			(uuid "43827245-f77b-4176-b44f-90e26e900544")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1753,7 +1753,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7699b9f3-00a6-446e-9408-18146cf585bf")
+			(uuid "6e2dd913-ced4-4f5e-b11c-6fa8f84cdb06")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1852,13 +1852,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "21e241d8-3f4c-4a32-8c32-0d015ea18611")
-		(at 50.5 36.7)
+		(at 133.88 90.17 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C10"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "0fca168c-92e3-4474-8a92-8a6165ebb420")
+			(uuid "db25a08b-fa13-4b57-a8c5-e95aa1313075")
 			(effects
 				(font
 					(size 1 1)
@@ -1867,9 +1867,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "4b726acd-83ce-4102-aab2-d3873802b61a")
+			(uuid "de93fba1-74dd-4a5e-b480-428f3d1a3481")
 			(effects
 				(font
 					(size 1 1)
@@ -1878,10 +1878,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "32009ea9-8049-4f52-9c17-0616cf485039")
+			(uuid "58284270-f417-4755-a98d-8bd0e1ede319")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1889,10 +1889,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "78964e97-9267-4ccf-8faa-569ddb4f92f2")
+			(uuid "28093f19-1f6f-4786-acb6-b1ce927e3a30")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1902,14 +1902,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "b760a1f4-b57a-4602-b18a-c41ef820ae35")
+			(uuid "99385745-c62b-4586-a262-f19f5e1a2136")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -1922,6 +1922,16 @@
 			(uuid "b956a585-2fd9-4cb2-91fb-d1966a6126a9")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b760a1f4-b57a-4602-b18a-c41ef820ae35")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -1930,16 +1940,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "4b1b2ed3-ec0a-4bb1-9652-7566eef21a3c")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "99385745-c62b-4586-a262-f19f5e1a2136")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -1964,7 +1964,7 @@
 			(uuid "715b7b92-50de-4f57-a74a-d5ae6a3bb0de")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -1973,7 +1973,7 @@
 			(uuid "f6fa57d8-fdd1-49f9-9177-614494d9edb9")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -1986,13 +1986,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "33295fe9-2239-42a8-807f-9026cfbe8ac7")
-		(at 36.5 58.3)
+		(at 119.28 108.185 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C14"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "e60a8f3c-a33f-4873-b55f-3ae6fe8271e9")
+			(uuid "90d25fe6-b37b-4122-b137-905c33bdb86a")
 			(effects
 				(font
 					(size 1 1)
@@ -2001,9 +2001,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "168786b7-7e82-4c5f-9250-770eeea245fe")
+			(uuid "46082b11-3260-4dac-876c-bbda0000b4d5")
 			(effects
 				(font
 					(size 1 1)
@@ -2012,10 +2012,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1fcfe77b-89d8-4c09-81de-c03ca68e921f")
+			(uuid "6cdd1b4a-cf6a-48ee-a2f2-d3273045fa24")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2023,10 +2023,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f50a1858-de95-434a-a2b1-7c5a93424c8c")
+			(uuid "e90a47bf-a48c-48ce-83dc-f9222ad23504")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2036,14 +2036,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "b2383a1f-3945-4840-91fa-43c41b01a958")
+			(uuid "3202d35d-895d-4547-b0ff-de4041f8745a")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -2056,6 +2056,16 @@
 			(uuid "399c2326-1d06-492a-aaf9-f99f775ed1d6")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b2383a1f-3945-4840-91fa-43c41b01a958")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -2064,16 +2074,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "33d6f722-02f9-4eae-b23a-6ec112b1bb78")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3202d35d-895d-4547-b0ff-de4041f8745a")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -2098,7 +2098,7 @@
 			(uuid "7e483f58-fc91-4cc8-8ec7-a5bf2d67d34e")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -2107,7 +2107,7 @@
 			(uuid "194721b4-aa1d-4288-a3b4-5ce6eb895031")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -2120,13 +2120,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "34157547-b8e3-4036-94d0-f1d69a2115a6")
-		(at 22.5 61.7)
+		(at 104.68 115.805 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C25"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "c554c4e4-5693-4527-ae7a-59c2d95a4f06")
+			(uuid "50e1dd03-3c1c-460e-a045-790dbb35f513")
 			(effects
 				(font
 					(size 1 1)
@@ -2135,9 +2135,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "67402772-3c8c-45bc-903e-7b108f142860")
+			(uuid "7a0f7606-9d9a-4b97-8bbf-4223b7512e84")
 			(effects
 				(font
 					(size 1 1)
@@ -2146,10 +2146,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4dceb35e-59c0-411a-9e4c-fbc916170218")
+			(uuid "3d9a4f67-9e6b-4c22-81fb-77c2c8961ecf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2157,10 +2157,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d4693f16-8436-4807-aed4-c99c82b5fc7f")
+			(uuid "6c673c12-bbfa-477d-b6ba-f0326983f6e2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2170,14 +2170,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "99a5b894-ff72-47b5-929c-911832914cd4")
+			(uuid "e87830da-e853-4959-a650-39c1b9ddc058")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -2190,6 +2190,16 @@
 			(uuid "d4e972da-5286-4815-bba0-2b96230da18d")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "99a5b894-ff72-47b5-929c-911832914cd4")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -2198,16 +2208,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "905f5e8a-3ae7-4986-809a-7f8bc9e06ec5")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "e87830da-e853-4959-a650-39c1b9ddc058")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -2232,7 +2232,7 @@
 			(uuid "abac0f66-ebba-47b9-9a05-56d6a1124f4b")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -2241,7 +2241,7 @@
 			(uuid "0aad836c-b2d8-478b-a48f-d17c763cf3bf")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -2254,13 +2254,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "36e7a81a-d22d-45a5-80d1-ca061b12d247")
-		(at 36 42)
+		(at 108.12 102.47)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C12"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "56ce875d-4d99-423a-90f7-86ddf5d8fc23")
+			(uuid "c3ee3e2d-826f-4314-86e8-895beb6a1cab")
 			(effects
 				(font
 					(size 1 1)
@@ -2271,7 +2271,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "cebb0f01-2fb7-4414-96e6-fbf3f1500dc6")
+			(uuid "ebcb6385-29fb-48f8-bbbb-fbfc349abda3")
 			(effects
 				(font
 					(size 1 1)
@@ -2283,7 +2283,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aa1959d7-d558-4c17-beff-64af88358b4b")
+			(uuid "b9776b79-91d3-4c81-80d1-21618594eb3c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2294,7 +2294,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fb5a376e-221a-44ef-8a64-3be88443ac74")
+			(uuid "5935d603-9c5d-4dbb-9c3d-bc9fc2727697")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2393,13 +2393,13 @@
 	(footprint "JST_PH_S8B-PH-K_1x08_P2.00mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "418d9dde-da28-455d-9781-96b18a20e147")
-		(at 25.06 66)
+		(at 99.08 126.680001)
 		(descr "JST PH series connector, S8B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH horizontal")
 		(property "Reference" "J3"
 			(at 7 -2.55 0)
 			(layer "F.SilkS")
-			(uuid "41303285-02b8-4e4a-8a47-63c64c9e6274")
+			(uuid "e1dc79d4-8d3d-4d04-afc3-0669f2a5440b")
 			(effects
 				(font
 					(size 1 1)
@@ -2410,7 +2410,7 @@
 		(property "Value" "CH5-8 INPUT (2.0mm JST)"
 			(at 7 7.45 0)
 			(layer "F.Fab")
-			(uuid "6059be84-33c2-4658-9ac2-607b0ca6f6fd")
+			(uuid "882b4db0-e0c8-491d-ada6-1269d063867f")
 			(effects
 				(font
 					(size 1 1)
@@ -2422,7 +2422,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e6f5b1f1-b37e-4c5a-a702-8e1325197cdf")
+			(uuid "8027e9ec-6719-4b98-a667-b234303f4af0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2433,7 +2433,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e835dec2-edb0-4182-ab81-298ed767996a")
+			(uuid "f87f82b7-611b-47b7-b1e6-b2568057f9d0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2867,13 +2867,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "41b6411b-64ae-4325-b360-1d93d03f39db")
-		(at 15.62 17)
+		(at 84.634999 76.835)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C36"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "a96872b6-a684-4595-aded-9c2e2f08e44a")
+			(uuid "7bb374b2-a079-442c-a6f5-f75db35fa2e6")
 			(effects
 				(font
 					(size 1 1)
@@ -2884,7 +2884,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "dbcfbf0b-b104-4de3-a968-409cb8e3e791")
+			(uuid "f0058ac9-487c-403b-9f12-baa0ba1592b1")
 			(effects
 				(font
 					(size 1 1)
@@ -2896,7 +2896,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ce092a8b-1c2a-46e4-a8dd-bb0508457769")
+			(uuid "1066c3e8-ca15-4cb7-a687-837eae455347")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2907,7 +2907,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "571542cb-9a40-4e05-9939-e043df38b0fc")
+			(uuid "9b27396d-8d2f-4074-ad94-074f31232560")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3006,13 +3006,13 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "4273af8d-f77c-4f83-b5d6-c3b6d4ae49b4")
-		(at 36 47)
+		(at 108.485 107.68)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U3"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "236f5d8d-4680-48db-8373-ea6ce5ed9e44")
+			(uuid "f766c2b0-18d1-4e8e-9783-e3316feb00e0")
 			(effects
 				(font
 					(size 1 1)
@@ -3023,7 +3023,7 @@
 		(property "Value" "THAT1646P08-U"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
-			(uuid "ba50ad6a-924d-4d54-87f7-0b984734971d")
+			(uuid "9f38db21-ee62-4460-8bed-6d2985eebb88")
 			(effects
 				(font
 					(size 1 1)
@@ -3035,7 +3035,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3354b035-6c72-4d05-b017-4861085ce133")
+			(uuid "4e2ff488-b9db-4660-8073-fb9f051451b6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3046,7 +3046,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1da461a7-c90c-4c92-8c82-cd0a550894df")
+			(uuid "32753b3a-9e3b-46f4-8451-7b77baa263ae")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3201,7 +3201,7 @@
 			)
 		)
 		(point
-			(at 39.81 50.81)
+			(at 112.295 111.49)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "d82a0cbe-1adb-47a5-a968-1d122eb6fd68")
@@ -3295,13 +3295,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "4763e0e5-5f8d-4a4a-8e12-f8d9876b6ff5")
-		(at 36.5 33.299999)
+		(at 119.28 82.55 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C19"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "78a75b3c-a65a-4dfc-99c9-99b14e435c9b")
+			(uuid "7b510c09-ac23-47f9-978f-ef74356e5b69")
 			(effects
 				(font
 					(size 1 1)
@@ -3310,9 +3310,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "724c7213-2cab-4d0d-bf8a-f68a24457446")
+			(uuid "21a5f5d8-8dad-4134-9334-b3a896bf6b25")
 			(effects
 				(font
 					(size 1 1)
@@ -3321,10 +3321,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0a4c4418-7119-4845-a171-d49f17d6505d")
+			(uuid "2ec5118e-d872-406f-b073-70086ec5c702")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3332,10 +3332,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "760b62ed-ec7a-471f-b969-f7b322cc7350")
+			(uuid "ba6c3069-21ca-405d-b065-a9624621ca2b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3345,14 +3345,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "66220cde-98b4-474f-b7e5-9b93300f7ad6")
+			(uuid "a998cb3f-5e5f-46d7-ae23-4350a3c2e8b2")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -3365,6 +3365,16 @@
 			(uuid "537840a1-0637-4eb0-8364-37f82f4a13bc")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "66220cde-98b4-474f-b7e5-9b93300f7ad6")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -3373,16 +3383,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "f1b6cd0e-65b1-4808-beee-8366843d3118")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a998cb3f-5e5f-46d7-ae23-4350a3c2e8b2")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -3407,7 +3407,7 @@
 			(uuid "bb0dc21f-505c-4bc4-a359-43dea9eba407")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -3416,7 +3416,7 @@
 			(uuid "d1ba3720-4b22-4b20-a752-6880a65771fc")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -3429,13 +3429,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "482902eb-4684-4060-8eae-79785455e818")
-		(at 36.5 61.7)
+		(at 119.28 115.805 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C15"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "fedad352-26db-4efd-944d-f87abd9ebfeb")
+			(uuid "3c17929e-beca-44e1-b7d6-865607dc2969")
 			(effects
 				(font
 					(size 1 1)
@@ -3444,9 +3444,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "cb8abd8d-08bb-4036-8538-5d2e48151920")
+			(uuid "f3236e5d-cbda-48d6-b732-c8f84827901a")
 			(effects
 				(font
 					(size 1 1)
@@ -3455,10 +3455,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "859a8c47-9952-48ac-90a7-2b313655c6bd")
+			(uuid "6318a095-ea06-4fc1-accc-a814b0890168")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3466,10 +3466,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e219bd75-2a91-490b-bbe3-b289ed2ea917")
+			(uuid "8fbdf391-b063-4d4c-8f8c-9a2af22b0f4a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3479,14 +3479,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "f42abb6f-13f2-4ec2-b9a9-dc9f77fab92d")
+			(uuid "42e0c3b3-8799-4090-a728-8c742543c8e4")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -3499,6 +3499,16 @@
 			(uuid "cce18953-9bec-4f3b-95d0-e2f508051751")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f42abb6f-13f2-4ec2-b9a9-dc9f77fab92d")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -3507,16 +3517,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "83555adc-0c01-4bc1-9d59-d8065f19bd4b")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "42e0c3b3-8799-4090-a728-8c742543c8e4")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -3541,7 +3541,7 @@
 			(uuid "1573f0c2-f153-4ade-ac8f-058195d31075")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -3550,7 +3550,7 @@
 			(uuid "39a5cf95-4d63-4078-8a1a-d427e8490168")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -3563,13 +3563,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "50806c7b-0869-4922-b32b-52c84b7e95c1")
-		(at 8.5 33.299999)
+		(at 90.08 82.55 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C39"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "da6cbf3e-5144-46d0-89fa-084f15fe50aa")
+			(uuid "e9a42865-2bd5-4cdf-95cb-4f87f217fcb2")
 			(effects
 				(font
 					(size 1 1)
@@ -3578,9 +3578,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "2361f18c-a632-4b8c-b732-b47c3f9e79dd")
+			(uuid "6384a1e9-a2eb-43fe-bc41-eb0db113bc77")
 			(effects
 				(font
 					(size 1 1)
@@ -3589,10 +3589,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aed3706e-5049-4fcd-b9da-9b1d9948cfcd")
+			(uuid "f5006a18-267c-4a19-87ae-5be9188ca304")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3600,10 +3600,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "552ecd41-04fc-446f-85b0-03d52ddb2566")
+			(uuid "8ae922d3-f97d-4bf9-bcad-1684d40d1dd5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3613,14 +3613,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "7ad83980-b1dd-4ff9-9d9d-c161803c763c")
+			(uuid "06583a9e-93ee-4974-b060-e01434dcf1e0")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -3633,6 +3633,16 @@
 			(uuid "97387ded-4fb9-4947-82c4-53a1e35cad98")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7ad83980-b1dd-4ff9-9d9d-c161803c763c")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -3641,16 +3651,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "42d72965-068e-4176-adfa-aebf5c22058a")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "06583a9e-93ee-4974-b060-e01434dcf1e0")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -3675,7 +3675,7 @@
 			(uuid "4a2868b0-78d9-4e2a-94e7-fc08caae4aa1")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -3684,7 +3684,7 @@
 			(uuid "613f00c6-9ff7-498b-8ea9-7af10ef39d2d")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -3697,13 +3697,13 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "54d4a721-26b1-4049-a812-4d93d86490d5")
-		(at 8 22)
+		(at 79.285 82.045)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U8"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "ff4d697e-f814-4d14-a2d3-3cc1d4a95126")
+			(uuid "3b75b1e3-e439-4411-8dd3-d4114ddd6823")
 			(effects
 				(font
 					(size 1 1)
@@ -3714,7 +3714,8 @@
 		(property "Value" "THAT1646P08-U"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
-			(uuid "fde21e11-2e6f-4a40-8f82-30dddba57573")
+			(hide yes)
+			(uuid "f7da7073-872d-49c0-a4ee-531249c1ba6c")
 			(effects
 				(font
 					(size 1 1)
@@ -3726,7 +3727,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a83ff6b6-7c86-487e-af0a-3a52b7de5fa5")
+			(uuid "517bf672-9525-419b-8fcd-776bcfd5c4b8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3737,7 +3738,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ca41e913-a5b0-4c8f-acd7-94f635510714")
+			(uuid "33e5b0ff-77ba-477a-9116-e41b26c5a30d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3892,7 +3893,7 @@
 			)
 		)
 		(point
-			(at 11.81 25.81)
+			(at 83.095 85.855)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "f858fc9c-211b-47e8-8f68-0777bb7a972e")
@@ -3986,13 +3987,13 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "5671a179-8ea4-4ff7-b377-51a901187eb2")
-		(at 50 22)
+		(at 123.085 82.045)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U2"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "a2083a82-2c9e-4d69-89a3-17564bf5d9e6")
+			(uuid "862face4-4d62-40e3-bc00-af7dbd11968e")
 			(effects
 				(font
 					(size 1 1)
@@ -4001,9 +4002,10 @@
 			)
 		)
 		(property "Value" "THAT1646P08-U"
-			(at 3.81 9.95 0)
+			(at 3.81 6.775 0)
 			(layer "F.Fab")
-			(uuid "581f0001-7cb1-4bb7-8159-810dae18addf")
+			(hide yes)
+			(uuid "72cf5c41-4305-42ae-be9d-4df125973c4f")
 			(effects
 				(font
 					(size 1 1)
@@ -4015,7 +4017,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ed1f119b-f756-4b17-8e28-c98e6f437010")
+			(uuid "0d056439-b771-4e63-9111-1d617800d4fe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4026,7 +4028,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d49d1a97-a870-471a-a3f3-1b9d507d3117")
+			(uuid "c82e4459-cf88-4f61-bef5-57e1a795e03b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4181,7 +4183,7 @@
 			)
 		)
 		(point
-			(at 53.81 25.81)
+			(at 126.895 85.855)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "88fe0a74-2513-46d7-ae9e-1dece1160be5")
@@ -4275,13 +4277,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "5a11f050-2016-4eee-9359-c9d85bf677e1")
-		(at 15.62 42)
+		(at 84.634999 102.47)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C31"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "04da7e84-c1eb-4889-ad1a-42c2a8142d7b")
+			(uuid "80dcfd5e-ffa5-4f33-8a56-c6b84ac096b7")
 			(effects
 				(font
 					(size 1 1)
@@ -4292,7 +4294,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "706fabf5-999b-440e-a72d-d1e4f6cbb82e")
+			(uuid "9f9a8def-372a-4cf1-a588-fb6af5ee49f0")
 			(effects
 				(font
 					(size 1 1)
@@ -4304,7 +4306,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6e776174-f907-4b89-a48c-3efaac783a60")
+			(uuid "4b4bb0a9-2337-4c9c-84c6-fa5038d1bad9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4315,7 +4317,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1aa404b6-2d9c-4b71-9254-1d9946124a24")
+			(uuid "3dacfcbb-9dd7-4249-878a-63967d072c8d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4414,13 +4416,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "6266ad02-435a-4aae-a29b-916e4bb2ae5c")
-		(at 57.62 17)
+		(at 128.435 76.835)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C6"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "079e70ed-0055-4f6f-bf1d-f874c2cae9e7")
+			(uuid "fa98cea5-1555-463d-b1d6-c4262857a5ef")
 			(effects
 				(font
 					(size 1 1)
@@ -4431,7 +4433,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "96c385a9-d92d-48a3-baf7-2e0f9b7d25ef")
+			(uuid "37f39d28-4fc0-4102-982b-392913b88069")
 			(effects
 				(font
 					(size 1 1)
@@ -4443,7 +4445,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0b8b7885-9352-4c6e-8333-897340446c42")
+			(uuid "3656f98c-52f0-40bf-a7a6-cc63e89ec521")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4454,7 +4456,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9b0cf41e-b2c4-4730-8e8d-407638699099")
+			(uuid "96338459-3ca5-463d-b17f-b836ee31e266")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4553,13 +4555,13 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "6a51aa74-aa07-4e75-b2b9-c0900981999e")
-		(at 36 22)
+		(at 108.485 82.045)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U4"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "cb5392bf-8467-4d73-be72-86786e727877")
+			(uuid "932a836b-7e6b-4505-9732-434264a657f4")
 			(effects
 				(font
 					(size 1 1)
@@ -4568,9 +4570,10 @@
 			)
 		)
 		(property "Value" "THAT1646P08-U"
-			(at 3.81 9.95 0)
+			(at 3.81 6.775 0)
 			(layer "F.Fab")
-			(uuid "536a5ab5-b05c-4770-9bf6-fbfc03ef8081")
+			(hide yes)
+			(uuid "8950cf2e-1e17-47ec-97f5-8dd44e3642d8")
 			(effects
 				(font
 					(size 1 1)
@@ -4582,7 +4585,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ea5679ff-7054-4182-87e2-2a1f175cc6b5")
+			(uuid "8999bb1d-40f5-40b2-8d3e-9dedbf095fe6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4593,7 +4596,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c7c9f3eb-669e-4067-ac5d-84166e92bcb3")
+			(uuid "adc5e3f5-2860-4aca-9821-e614c819e794")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4748,7 +4751,7 @@
 			)
 		)
 		(point
-			(at 39.81 25.81)
+			(at 112.295 85.855)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "41a63408-4062-4986-866c-8d4d0040829f")
@@ -4842,13 +4845,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "6ef1ab9c-2251-405f-b8f3-8d748f9ff319")
-		(at 50.5 61.7)
+		(at 133.88 115.805 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C5"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "258ed337-be92-49ff-b59c-bad63ee94a6d")
+			(uuid "0498d5d3-570c-4723-ae41-4a2d51031d2d")
 			(effects
 				(font
 					(size 1 1)
@@ -4857,9 +4860,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "37863724-1fb5-40a7-909a-c8be297dff76")
+			(uuid "7464f1f4-fa19-4fcb-8ee2-867755318491")
 			(effects
 				(font
 					(size 1 1)
@@ -4868,10 +4871,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "830c347c-4647-401b-a3a4-831b3b979ca1")
+			(uuid "51d3fa9f-77ce-41fd-8757-18448e6d21b2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4879,10 +4882,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a624e326-9d01-4016-8121-d487a623f1d7")
+			(uuid "90047d6d-6631-4306-86f2-b42ab09980a8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4892,14 +4895,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "1a3698f1-1ac3-48f3-b256-e7d3983e5444")
+			(uuid "563830ff-1da1-496b-8dfc-97e663f7c75b")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -4912,6 +4915,16 @@
 			(uuid "a4175cfa-ecc0-45ab-bdbe-29077925da2e")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1a3698f1-1ac3-48f3-b256-e7d3983e5444")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -4920,16 +4933,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "3a616a0a-dfcd-4cac-96d7-bbe866c932ee")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "563830ff-1da1-496b-8dfc-97e663f7c75b")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -4954,7 +4957,7 @@
 			(uuid "0f88db3d-ff79-461b-bfbb-fc6119a26c3d")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -4963,7 +4966,7 @@
 			(uuid "4d3a0767-64da-4869-96b9-2337e69520bb")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -4976,13 +4979,13 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "6f7805a3-453b-4f50-ace9-15f7fcf48d60")
-		(at 8 47)
+		(at 79.285 107.68)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U7"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "714b300f-c4cc-4f3c-bc08-c5713264d3fc")
+			(uuid "c723fd2d-c443-402b-82b6-6906bc0fdb80")
 			(effects
 				(font
 					(size 1 1)
@@ -4993,7 +4996,7 @@
 		(property "Value" "THAT1646P08-U"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
-			(uuid "a6da1a79-91f2-44a4-9370-c8de3a3edd33")
+			(uuid "616fd82d-a225-4d29-afc1-a4059e661474")
 			(effects
 				(font
 					(size 1 1)
@@ -5005,7 +5008,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dc0aa907-6719-4aba-92d3-b001a7411b9c")
+			(uuid "5fd3c542-13b6-4a97-af53-e719a3a0f439")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5016,7 +5019,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "17562c31-010d-4ad1-8848-53e0b923157d")
+			(uuid "88c666b0-4945-4ad1-8be3-76b352c47487")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5171,7 +5174,7 @@
 			)
 		)
 		(point
-			(at 11.81 50.81)
+			(at 83.095 111.49)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "7d800aa0-9574-4c82-96bf-1b8a1320e557")
@@ -5265,13 +5268,13 @@
 	(footprint "JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7a6e7247-26b2-411c-9fdd-70e7db9a0cd4")
-		(at 9.48 66)
+		(at 80.55 126.680001)
 		(descr "JST PH series connector, S3B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH horizontal")
 		(property "Reference" "J10"
 			(at 2 -2.55 0)
 			(layer "F.SilkS")
-			(uuid "8b278000-b256-4868-b454-b270acd9f1e4")
+			(uuid "eb6b752e-46aa-40e7-8d29-3853abdd890d")
 			(effects
 				(font
 					(size 1 1)
@@ -5282,7 +5285,7 @@
 		(property "Value" "+15V / GND / -15V"
 			(at 2 7.45 0)
 			(layer "F.Fab")
-			(uuid "ef74b8f5-7f3a-44b1-aba4-85aec4154471")
+			(uuid "fae1fefb-1093-4997-a565-31cc379d9be3")
 			(effects
 				(font
 					(size 1 1)
@@ -5294,7 +5297,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c01e2792-fd5e-44e6-ba46-346d516b75fe")
+			(uuid "5f1f93f4-2ab1-4b02-816d-0b0bb96e0717")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5305,7 +5308,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "290627ca-25b8-47ba-94e6-4fa4617beaa4")
+			(uuid "0d5891ba-165a-48af-8e75-ad8405c8928f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5694,13 +5697,13 @@
 	(footprint "CP_Radial_D5.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "7e682465-6f27-4b90-8002-9c1894f45541")
-		(at 18.17 67.5)
+		(at 91.754888 125.095)
 		(descr "CP, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=7mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.00mm diameter 5mm height 7mm Electrolytic Capacitor")
 		(property "Reference" "C42"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "7a07f6bc-ecb5-49fa-9838-e20539f80dde")
+			(uuid "d91cb9b3-919e-4f11-8d6c-ea28db799687")
 			(effects
 				(font
 					(size 1 1)
@@ -5711,7 +5714,7 @@
 		(property "Value" "47u 25V"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "48553cae-da9f-4977-a0a6-6a51addd8d65")
+			(uuid "082857cc-d9cf-4e01-9fc7-55e101634727")
 			(effects
 				(font
 					(size 1 1)
@@ -5723,7 +5726,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fdcf337d-911a-4fa7-94c1-01487f6e49b4")
+			(uuid "e807cc46-5b1f-4c12-86f9-0df13d6f07a8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5734,7 +5737,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "779c13a6-3a56-4ad6-b110-d6ecad7394d7")
+			(uuid "134ed930-ddb0-47a0-abec-0767c88ca286")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7044,13 +7047,13 @@
 	(footprint "DSUB-25_Socket_Horizontal_P2.77x2.54mm_EdgePinOffset9.40mm"
 		(layer "F.Cu")
 		(uuid "84131d59-4e96-4a98-9d9d-844a462afa05")
-		(at 14.625 11.94 180)
+		(at 88.645 72.620001 180)
 		(descr "25-pin D-Sub connector, horizontal/angled (90 deg), THT-mount, socket (female), pitch 2.77x2.54mm, pin-PCB-offset 9.4mm, see https://docs.rs-online.com/02d6/0900766b81585df2.pdf")
 		(tags "25-pin D-Sub connector horizontal angled 90deg THT socket pitch 2.77x2.54mm pin-PCB-offset 9.4mm")
 		(property "Reference" "J1"
 			(at -16.62 -1.8 180)
 			(layer "F.SilkS")
-			(uuid "e5ecd931-5313-43d0-ada6-149e18284633")
+			(uuid "242bf93a-5a95-4046-875a-570defc15469")
 			(effects
 				(font
 					(size 1 1)
@@ -7061,7 +7064,7 @@
 		(property "Value" "DB25 FEMALE - TASCAM OUT"
 			(at -16.62 20.01 180)
 			(layer "F.Fab")
-			(uuid "ff26266a-9f2a-4c51-9607-10d47db5f37c")
+			(uuid "5759488b-959d-4b6d-95c7-f19c7c061ca6")
 			(effects
 				(font
 					(size 1 1)
@@ -7073,7 +7076,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e07c9f3b-06c5-4984-b882-fffd836fabd7")
+			(uuid "763dc8b2-7a90-45dc-bcd2-f00114f63815")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7084,7 +7087,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e3dd054f-240a-4528-90ce-add4bcd2e30d")
+			(uuid "bf62f423-8a5e-46c7-b22a-2c29419c75f1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8160,7 +8163,7 @@
 			)
 		)
 		(point
-			(at 31.245 0)
+			(at 105.265 60.680001)
 			(size 2)
 			(layer "F.Fab")
 			(uuid "bb2fdff6-f09a-4c7d-89f2-d949d4b6fce2")
@@ -8406,13 +8409,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "916e5e9f-aed7-46cc-9d16-1d8cc2b98c41")
-		(at 22.5 58.3)
+		(at 104.68 108.185 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C24"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "1e9064de-3631-4344-be1f-55a7200d7721")
+			(uuid "af411e9a-c9c7-4af0-a75e-e6535555f96b")
 			(effects
 				(font
 					(size 1 1)
@@ -8421,9 +8424,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "f262f9db-629f-4e38-a316-0aa48fb4283a")
+			(uuid "5c049db4-f5c4-4ee4-9295-be2ffabd2bb1")
 			(effects
 				(font
 					(size 1 1)
@@ -8432,10 +8435,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c4227589-90cd-4465-accf-f6ed68bdf7eb")
+			(uuid "c2c4191b-efdd-4400-82fe-3d1afcd8d9d2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8443,10 +8446,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "032030f8-90b2-4e47-b8be-e45780394492")
+			(uuid "dee80aa6-c12c-4193-b360-2dc54d8b57fe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8456,14 +8459,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "73328ba2-2258-42e8-84d2-edb49f006b7d")
+			(uuid "5b48c0c1-3bc1-425a-8aad-86433169f5da")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -8476,6 +8479,16 @@
 			(uuid "7e68e9e3-0532-4b80-adaf-bfb89f043d6a")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "73328ba2-2258-42e8-84d2-edb49f006b7d")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -8484,16 +8497,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "682b4009-b8ed-4651-98e4-ce918aeb8853")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "5b48c0c1-3bc1-425a-8aad-86433169f5da")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -8518,7 +8521,7 @@
 			(uuid "b1bbfc92-eb0e-431d-a560-bbc22fe73b4e")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -8527,7 +8530,7 @@
 			(uuid "5a8c296b-e73d-4a15-9d59-1d3ff1e17276")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -8540,13 +8543,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "954e526e-c771-447a-8626-c6e8d8d1ff78")
-		(at 8.5 58.3)
+		(at 90.08 108.185 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C34"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "4b0c2c0d-ef66-4885-bd61-f6a35160637e")
+			(uuid "82d89d17-526f-44b1-a61e-5ceade6a423f")
 			(effects
 				(font
 					(size 1 1)
@@ -8555,9 +8558,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "bcde1dd8-d45b-4543-a289-23f03ef8adc6")
+			(uuid "3691ca4f-f369-4c9a-9670-64f182591b20")
 			(effects
 				(font
 					(size 1 1)
@@ -8566,10 +8569,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a1d618a9-e218-4022-b61b-10a5f43e7f1b")
+			(uuid "fbca2a9e-2ea5-422e-a2f6-4f998a14750f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8577,10 +8580,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9fad74a8-2a02-4a46-bf36-76aac417d224")
+			(uuid "b6d05e6a-1e03-4f28-bbbc-e4c6e52b4833")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8590,14 +8593,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "8a884e6b-a8ff-4234-b729-0a88293b79b8")
+			(uuid "b4de3d80-2fe3-494e-b9fd-96b836dbb93c")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -8610,6 +8613,16 @@
 			(uuid "f1e7a845-0a9f-4f6e-b3a9-a187e3b72104")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8a884e6b-a8ff-4234-b729-0a88293b79b8")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -8618,16 +8631,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "0a944e7a-69d6-4fbe-b78b-a498db8a313b")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b4de3d80-2fe3-494e-b9fd-96b836dbb93c")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -8652,7 +8655,7 @@
 			(uuid "e7ee57e6-0846-40f9-909b-08a5486dfa79")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -8661,7 +8664,7 @@
 			(uuid "6f4d53fe-33d0-4878-899f-c6b4bb2e38dd")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -8674,13 +8677,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "95895740-308b-4078-a957-457fbb044060")
-		(at 8.5 36.7)
+		(at 90.08 90.17 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C40"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "55aad9d2-0c2d-4b90-af94-90343d2a1d0c")
+			(uuid "b4137838-d5ad-49d3-be09-982e339dcb54")
 			(effects
 				(font
 					(size 1 1)
@@ -8689,9 +8692,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "fb5d0118-1b37-4764-8b7c-2ccd9106dbe8")
+			(uuid "0b37a5eb-6d2f-4d87-acc4-02cabc5ff433")
 			(effects
 				(font
 					(size 1 1)
@@ -8700,10 +8703,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "41fd5c80-52fa-48be-8c11-2bdac79126b8")
+			(uuid "6dd2f75e-e11f-459d-a89e-d650be42db44")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8711,10 +8714,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "39df7aed-8051-43c2-8551-ad76dc28ec70")
+			(uuid "4dac063d-04e1-488e-9394-687c77e7abc1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8724,14 +8727,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "d2f01cbc-2e37-4aa6-b7f1-e13c6e24490d")
+			(uuid "38a219b7-8668-4657-b9cf-6ea2ca5cd044")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -8744,6 +8747,16 @@
 			(uuid "aaa41a50-0aa1-4c3a-99b5-6a07c9852d93")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d2f01cbc-2e37-4aa6-b7f1-e13c6e24490d")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -8752,16 +8765,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "5202ff29-9608-420b-abf5-4ce3e66172de")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "38a219b7-8668-4657-b9cf-6ea2ca5cd044")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -8786,7 +8789,7 @@
 			(uuid "7a5fbd42-9c63-411a-84a5-0536a6b62388")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -8795,7 +8798,7 @@
 			(uuid "66442968-7699-43c2-ad65-78e2f17cfae2")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -8808,13 +8811,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "aa1f8f13-a43e-4d19-91c5-d362874e9910")
-		(at 8.5 61.7)
+		(at 90.08 115.805 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C35"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "015525fb-d5f1-4c38-a73b-143ffa10a47c")
+			(uuid "17b344e0-6685-4a60-bc46-3a7cb954c168")
 			(effects
 				(font
 					(size 1 1)
@@ -8823,9 +8826,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "deb89099-2a68-44f6-85a6-103af8e8aa29")
+			(uuid "c9dfe19e-240a-400b-b982-269de9624e6f")
 			(effects
 				(font
 					(size 1 1)
@@ -8834,10 +8837,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f6f34467-da65-4cc7-b572-5bdab56fe085")
+			(uuid "8d2bff5b-0dc8-453b-86a1-7dbe69e65942")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8845,10 +8848,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3626e4a3-6f1b-4614-87ba-71115f462504")
+			(uuid "8fdc9261-3c99-4dde-b768-434bfe8b37ba")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8858,14 +8861,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "3fd1397a-a1ce-4591-a550-9a5e6167e2f9")
+			(uuid "a1ebe53c-39fd-4451-81fb-c051e45a1efb")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -8878,6 +8881,16 @@
 			(uuid "1457f611-627b-4a55-ab65-38fb84c5938a")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3fd1397a-a1ce-4591-a550-9a5e6167e2f9")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -8886,16 +8899,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "2174cd4c-fb46-42fd-a6f3-867bc5ffcda4")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a1ebe53c-39fd-4451-81fb-c051e45a1efb")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -8920,7 +8923,7 @@
 			(uuid "89fec8de-2ca9-47b2-ad9d-a83cb78313d8")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -8929,7 +8932,7 @@
 			(uuid "96f9c85b-a5c0-47ef-b0e5-1eeb6a9e2f6f")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -8942,13 +8945,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "ac1d2a9d-1f92-458f-81a3-9fd7a7ac09bb")
-		(at 50 17)
+		(at 122.72 76.835)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C7"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "c452c81b-d553-43ca-93e7-47482a4c8a30")
+			(uuid "bd76b829-a012-4640-a005-b3e1beaa7770")
 			(effects
 				(font
 					(size 1 1)
@@ -8959,7 +8962,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "e22faec9-2fca-4220-ae96-5f19afc0e25a")
+			(uuid "3e216f94-7435-4749-87e4-504c5aa67a67")
 			(effects
 				(font
 					(size 1 1)
@@ -8971,7 +8974,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "475fa165-b6f7-447d-94b3-06979e74b0db")
+			(uuid "22dba54b-0c4b-40ae-a189-0d325bc511d6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8982,7 +8985,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d77a24f2-11c0-4308-bf71-0e2a6e321fd6")
+			(uuid "6830d9b2-8a6d-4c65-a753-1dddbed8b699")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9081,13 +9084,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "ac23ac10-9d61-4c27-8d85-ac3caf05e60c")
-		(at 29.62 17)
+		(at 99.235 76.835)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C26"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "a585bd8f-d7ce-479e-aa26-3dfc99c7ec59")
+			(uuid "4907e5bd-0f0f-4a70-ab31-1e47f1c504a1")
 			(effects
 				(font
 					(size 1 1)
@@ -9098,7 +9101,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "1b8ea28b-0b9d-4893-af5c-f9303dfa2cef")
+			(uuid "b9a72207-130d-4d00-bd64-8cb0603e00fc")
 			(effects
 				(font
 					(size 1 1)
@@ -9110,7 +9113,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "409af3d4-fba8-4c55-84b8-98e0b20894c1")
+			(uuid "306bb53b-8ff6-4323-ad92-98f7757f2234")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9121,7 +9124,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9f556b23-14ad-4846-8ba3-5b2d35c6cf7e")
+			(uuid "bc7b6149-0c6c-4b85-a903-f9a5c10ade25")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9220,13 +9223,13 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "af6d9c71-2619-4d27-b72e-fa2681bddf36")
-		(at 50 47)
+		(at 123.085 107.68)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U1"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "0956649a-0334-48e3-90b7-af2db9c45a2c")
+			(uuid "46cff9c5-5143-4fe1-9419-1f9542519fee")
 			(effects
 				(font
 					(size 1 1)
@@ -9237,7 +9240,7 @@
 		(property "Value" "THAT1646P08-U"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
-			(uuid "31d30b9f-3418-4e6e-9c18-aee1f98d0737")
+			(uuid "6c109d53-7f60-4721-9e59-c7cc60a05c6b")
 			(effects
 				(font
 					(size 1 1)
@@ -9249,7 +9252,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c612e0da-fe66-43ad-9733-702b9928697d")
+			(uuid "ef9d9132-352b-432d-8f61-3fdddd6b8fce")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9260,7 +9263,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c4f2a6d1-15b5-4ead-a171-e905babd047c")
+			(uuid "606b65a1-6044-4f23-884f-daa47921199a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9415,7 +9418,7 @@
 			)
 		)
 		(point
-			(at 53.81 50.81)
+			(at 126.895 111.49)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "c9d7a132-595c-474b-a35e-bd2636710239")
@@ -9509,13 +9512,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "ba641bc1-c8d1-434c-9edb-3891df0b2368")
-		(at 50.5 33.299999)
+		(at 133.88 82.55 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C9"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "a4d72ec3-18ad-4f53-88ed-07c679b1ceb0")
+			(uuid "9f1fb269-24d3-4385-b8cf-d58b13859911")
 			(effects
 				(font
 					(size 1 1)
@@ -9524,9 +9527,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "77af85b8-ed40-4c77-9110-611b30f32dbe")
+			(uuid "5018ec32-6bbc-4f6a-9a61-13e75be15c0b")
 			(effects
 				(font
 					(size 1 1)
@@ -9535,10 +9538,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b88b6272-492a-4fb5-a358-38a607ea52e6")
+			(uuid "af6cf2de-345a-455f-9a4a-70a98019e07b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9546,10 +9549,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b8ba737d-e610-4825-88e2-8b4cbdfc5fb4")
+			(uuid "e49370ca-772a-4cd4-b722-d8a5f26548df")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9559,14 +9562,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "a524a7e1-0cd3-4e2c-964e-3a2fcb9c8de5")
+			(uuid "375f363d-3d7e-4e65-8dac-7754519155ae")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -9579,6 +9582,16 @@
 			(uuid "b4c3648b-8eb9-42f1-b1a4-e8fa82ee9706")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a524a7e1-0cd3-4e2c-964e-3a2fcb9c8de5")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -9587,16 +9600,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "34063c93-00ff-4680-8fee-5593c433cf1a")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "375f363d-3d7e-4e65-8dac-7754519155ae")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -9621,7 +9624,7 @@
 			(uuid "873513d4-d6f7-4c07-ae81-239e1d99dbc4")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -9630,7 +9633,7 @@
 			(uuid "7726b11f-1686-4b9e-8964-d21ab221822e")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -9643,13 +9646,13 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "c02e8726-8ebd-4839-b1b3-2d7a5cf4ba85")
-		(at 22 22)
+		(at 93.885 82.045)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U6"
-			(at 3.81 -2.33 0)
+			(at 7.255 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "20653061-02bb-4961-9315-d64d9433a635")
+			(uuid "77041557-1b3b-4f2c-9a67-336e531f0f08")
 			(effects
 				(font
 					(size 1 1)
@@ -9660,7 +9663,8 @@
 		(property "Value" "THAT1646P08-U"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
-			(uuid "df4156fd-6424-47ac-a961-4d185b448154")
+			(hide yes)
+			(uuid "3faabfbe-3cc7-46e7-9ee3-a6fe821588ad")
 			(effects
 				(font
 					(size 1 1)
@@ -9672,7 +9676,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "df0da722-86d1-42f4-956d-6c6dfe417714")
+			(uuid "4d69a997-300d-4527-8195-9eebe74df15d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9683,7 +9687,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "581c378d-b729-4cfd-975c-f9a21b90a8bb")
+			(uuid "164206cd-ef61-46cc-bb59-07e565f10534")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9838,7 +9842,7 @@
 			)
 		)
 		(point
-			(at 25.81 25.81)
+			(at 97.695 85.855)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "b1dd964d-5c3b-4db5-908c-92491d672d29")
@@ -9932,13 +9936,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "c51b0916-1e33-43d4-aec9-d115aaf3e853")
-		(at 8 42)
+		(at 78.92 102.47)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C32"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "21e510b8-9e71-4255-a212-4879f5d07642")
+			(uuid "7fb4bc2b-8012-4cd3-9898-a97159443a13")
 			(effects
 				(font
 					(size 1 1)
@@ -9949,7 +9953,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "b393a055-98f0-487b-8f76-2b3bdf87fe33")
+			(uuid "6151a050-46e4-4d50-a5c1-55904c439fff")
 			(effects
 				(font
 					(size 1 1)
@@ -9961,7 +9965,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d3fc3f2d-d977-4db2-a7b2-2d09c22adfef")
+			(uuid "5e19a7a7-3618-48d8-aec6-6eafebc3f603")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9972,7 +9976,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "38249ef0-7b1b-444a-b9f4-965324247f25")
+			(uuid "c32528c0-aaa7-4d6d-85dc-05f5d094186e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10071,13 +10075,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "c980d497-e733-4f65-8605-6ed57484a690")
-		(at 29.62 42)
+		(at 99.235 102.47)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C21"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "7fe5cd48-915b-4af5-990f-e37c4fb5dd20")
+			(uuid "58e4c39e-a23a-4c53-954a-a14b9330b652")
 			(effects
 				(font
 					(size 1 1)
@@ -10088,7 +10092,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "de22c0c2-9339-4c11-942f-59590d8694f7")
+			(uuid "b21e093e-cd2a-4c25-b6aa-5238ac220666")
 			(effects
 				(font
 					(size 1 1)
@@ -10100,7 +10104,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0dff9ea7-6869-48f8-8a98-3a1f7b0e4761")
+			(uuid "f000ff30-bef7-486a-bfde-572ea21e332a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10111,7 +10115,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f05d7b7c-239b-4e8f-956f-15f572824b96")
+			(uuid "61b03aea-4e46-48b3-89f2-72efd96e2dbd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10210,13 +10214,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "d895f268-38b6-48e2-bb89-aef620f49f7d")
-		(at 22 42)
+		(at 93.52 102.47)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C22"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "343c3300-3904-408a-b34d-ccc3fa33f234")
+			(uuid "448fd2f5-1a5c-4fcf-8991-b142291190d1")
 			(effects
 				(font
 					(size 1 1)
@@ -10227,7 +10231,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "78f4abde-8df6-4545-b511-ffcceff29438")
+			(uuid "0a4f697a-d364-4f71-ac6d-651877c57319")
 			(effects
 				(font
 					(size 1 1)
@@ -10239,7 +10243,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "731c9099-021e-456c-92fd-985850fd8e63")
+			(uuid "4d5dcaca-520b-44ca-ba02-fd8e64a5f1f3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10250,7 +10254,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "83525179-279c-4954-bb3b-dce4a942b38d")
+			(uuid "9065965e-0c76-4594-a22d-a65eef79630a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10349,13 +10353,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "d8dd241f-32e3-4fdc-b6ef-a2e61a703666")
-		(at 36 17)
+		(at 108.12 76.835)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C17"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "9287d17b-5a27-4a1a-8d1d-21166cc2d944")
+			(uuid "e3188c9b-ddfa-45bc-99c0-bae1f69c2626")
 			(effects
 				(font
 					(size 1 1)
@@ -10366,7 +10370,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "cd7cc0c4-5052-4205-b323-3834898a89b1")
+			(uuid "f54992d3-7967-4d5b-b43f-4c780d32dbde")
 			(effects
 				(font
 					(size 1 1)
@@ -10378,7 +10382,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c3fc9fc4-7f99-499c-b601-112af50fbe6d")
+			(uuid "d7041a2e-b25f-43d1-bb84-51fcab7cc200")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10389,7 +10393,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "efc29c9d-612e-4078-862b-641a5ec9148f")
+			(uuid "0c6e650a-a34e-4ba4-b5df-62e62daa535d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10488,13 +10492,13 @@
 	(footprint "JST_PH_S8B-PH-K_1x08_P2.00mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "daaf235e-5941-4f0e-b2b8-0d13a7d80756")
-		(at 44.66 66)
+		(at 118.68 126.680001)
 		(descr "JST PH series connector, S8B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH horizontal")
 		(property "Reference" "J2"
 			(at 7 -2.55 0)
 			(layer "F.SilkS")
-			(uuid "68a21100-7b8a-4260-b51c-0496015568d5")
+			(uuid "b1bafb67-dd9c-444b-97e4-1b45e8e2c41b")
 			(effects
 				(font
 					(size 1 1)
@@ -10505,7 +10509,7 @@
 		(property "Value" "CH1-4 INPUT (2.0mm JST)"
 			(at 7 7.45 0)
 			(layer "F.Fab")
-			(uuid "06919abe-73ae-4bba-be83-ea5247c6ff76")
+			(uuid "072f9720-029b-4f65-8485-9526f8f51eb0")
 			(effects
 				(font
 					(size 1 1)
@@ -10517,7 +10521,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b503cb2d-49e1-40d2-b4c0-63aba6568205")
+			(uuid "465e368f-f0c9-4f97-8f07-4a5540726084")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10528,7 +10532,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9909aa8f-c474-4e14-8ea8-c4fd09c52d57")
+			(uuid "ac9c3ae9-6ffb-4c62-bbde-2f00991063cd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10962,13 +10966,13 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "dafbf22c-6be6-4b1f-be30-ce1a0a144d98")
-		(at 22 47)
+		(at 93.885 107.68)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U5"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "e15547d3-ec44-48f7-8cb2-32a0bb691b11")
+			(uuid "48a4beb4-8b15-4a27-ba3b-8e730a50076d")
 			(effects
 				(font
 					(size 1 1)
@@ -10979,7 +10983,7 @@
 		(property "Value" "THAT1646P08-U"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
-			(uuid "2f344664-34e3-4de6-ae7c-3b205e7ea795")
+			(uuid "05781df5-8466-489e-96b1-328a43ee972b")
 			(effects
 				(font
 					(size 1 1)
@@ -10991,7 +10995,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f97d5b96-3c3c-45c5-baf9-33d7ea913163")
+			(uuid "8748658e-3c51-4fda-9aca-9c84bac5cfcd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11002,7 +11006,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d47453e8-d0dd-4adc-93b1-a535eb0137e2")
+			(uuid "8602019d-2a49-485e-9851-0f07cdec0828")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11157,7 +11161,7 @@
 			)
 		)
 		(point
-			(at 25.81 50.81)
+			(at 97.695 111.49)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "9eddd6fa-ad86-407a-acbb-bf991af6edcb")
@@ -11251,13 +11255,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "e3330344-c9e5-4f62-af62-7c713acfdd20")
-		(at 22.5 33.299999)
+		(at 104.68 82.55 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C29"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "7dfdbb5e-efb0-46f1-a027-35985393f1b9")
+			(uuid "33c1eda1-36d7-4d17-87f0-f3403748b7f2")
 			(effects
 				(font
 					(size 1 1)
@@ -11266,9 +11270,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "e28f2ff6-df17-4c7c-8c05-f9492b4af0c1")
+			(uuid "d1503668-253b-4cc2-bed1-0f724bb67cbf")
 			(effects
 				(font
 					(size 1 1)
@@ -11277,10 +11281,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a87d83b0-0cdc-4a3b-8a3d-5e1693e48b26")
+			(uuid "ce81cbef-79d1-430a-8468-6160d236b687")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11288,10 +11292,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ee338db6-5991-4607-a903-3862192055f2")
+			(uuid "868fc433-8247-4dca-8fab-5d23f67f931c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11301,14 +11305,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "fd7848db-3f20-4207-94e1-887874509500")
+			(uuid "f38dc9b5-24dd-489a-9abb-b2634846afe4")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -11321,6 +11325,16 @@
 			(uuid "cef9343c-cb4b-4930-a58b-16ecf044f57b")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fd7848db-3f20-4207-94e1-887874509500")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -11329,16 +11343,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "0237926c-af7f-473a-98d7-9a0a4939a577")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f38dc9b5-24dd-489a-9abb-b2634846afe4")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -11363,7 +11367,7 @@
 			(uuid "aed923d6-f0a2-4e4d-a7d0-1eaffe216edb")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -11372,7 +11376,7 @@
 			(uuid "9b48123e-cd67-4769-b56c-d2e9c7a59c20")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -11385,13 +11389,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "e3cd0ddd-9c6f-4fb5-96fb-9c75232aea0f")
-		(at 22.5 36.7)
+		(at 104.68 90.17 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C30"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "dd9d754b-70ff-4bf9-8d68-eafa6b6debed")
+			(uuid "5c8c7224-9c14-439c-a732-4c241673b5bc")
 			(effects
 				(font
 					(size 1 1)
@@ -11400,9 +11404,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "2381470c-c69a-4307-827e-abdc6d50cf0a")
+			(uuid "cf2ec9da-8fd8-459b-a560-3f811dfd48b0")
 			(effects
 				(font
 					(size 1 1)
@@ -11411,10 +11415,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1436ca51-8a45-4142-a873-809a36a17c7e")
+			(uuid "ca5fc8ce-c928-4f6f-9066-cbc8bb7892e6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11422,10 +11426,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5cb156db-21f8-4cbf-a6c0-8bfb2f9c9c79")
+			(uuid "aa4fe41f-5523-4af8-9f11-fdb84f76b0a1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11435,14 +11439,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "9a0e02ad-a0a5-431e-bed2-ae08cba131da")
+			(uuid "9040a46d-c6b6-4ff6-a217-4cec08a33096")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -11455,6 +11459,16 @@
 			(uuid "30cbbbf8-90fa-4e06-b0cb-3241d0629a02")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9a0e02ad-a0a5-431e-bed2-ae08cba131da")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -11463,16 +11477,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "a4cde3ce-623e-4698-8511-0a391b987787")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "9040a46d-c6b6-4ff6-a217-4cec08a33096")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -11497,7 +11501,7 @@
 			(uuid "895089ce-12a0-4d83-8d84-93a33046df8c")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -11506,7 +11510,7 @@
 			(uuid "7b3b53ed-9279-4734-9145-d7c32deecfbe")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -11519,13 +11523,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "e4b26e50-718f-406e-8948-195e7684169f")
-		(at 50 42)
+		(at 122.72 102.47)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C2"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "cddc1fc2-4af7-4e6a-b244-41af3dec620c")
+			(uuid "7ef77307-bf63-4129-9e17-a0399337e045")
 			(effects
 				(font
 					(size 1 1)
@@ -11536,7 +11540,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "17a04283-baff-47a0-8a0e-2d73cc998f90")
+			(uuid "65eb6009-1c9e-41ea-9dd7-8470c79a7ba7")
 			(effects
 				(font
 					(size 1 1)
@@ -11548,7 +11552,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b04a182c-b2f9-42a2-8b94-0a4882110856")
+			(uuid "22b6be0b-1c9c-4827-8461-306f11f0742b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11559,7 +11563,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "923b53d6-f471-4d6f-a3c3-a26be031a388")
+			(uuid "8c72d0c6-520d-4c6f-a9c2-9032650365bd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11658,13 +11662,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "e51664ec-cf94-4dfe-9723-5631ee029e29")
-		(at 43.62 17)
+		(at 113.835 76.835)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C16"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "5a328c19-a960-492f-ad13-e92fe061fa22")
+			(uuid "a02b42c4-20b7-460d-b031-1ecea49884e7")
 			(effects
 				(font
 					(size 1 1)
@@ -11675,7 +11679,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "a7f25eeb-9952-4ca8-8a99-fb066bc25a65")
+			(uuid "d6407a34-b1e8-4707-b7bc-fb8202263ebd")
 			(effects
 				(font
 					(size 1 1)
@@ -11687,7 +11691,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "59b5673e-1e54-4431-be99-2f553d57cb60")
+			(uuid "96b20c20-de98-41ce-a729-362c870d62eb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11698,7 +11702,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "512cb6f2-da09-4362-bf8d-2ca8ab86fea9")
+			(uuid "23f3b3ba-289c-413d-b7df-c4be44bb4a41")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11797,13 +11801,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "ebe6ac00-2fde-4de3-ac3a-b14a214d6825")
-		(at 8 17)
+		(at 78.92 76.835)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C37"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "05db59e8-2dca-4c15-b0fc-140e3859876e")
+			(uuid "cf583b8f-39f3-43fe-bf73-f3d363777fce")
 			(effects
 				(font
 					(size 1 1)
@@ -11814,7 +11818,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "60c45a74-2062-48a9-b56c-cfc6c1c589fe")
+			(uuid "7e4bd1b0-c361-4159-a8fc-2454635e6149")
 			(effects
 				(font
 					(size 1 1)
@@ -11826,7 +11830,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5d21ff74-5a68-4158-937e-9941988ae161")
+			(uuid "6744c275-9128-47e2-a595-7fffc962fa08")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11837,7 +11841,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c5a7a70c-5d08-4a96-8314-398628f1e050")
+			(uuid "a580f8df-e8ac-4500-b058-f4a70ec25640")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11936,13 +11940,13 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "eff1ce76-c12c-4b14-85f6-4515b418da9e")
-		(at 50.5 58.3)
+		(at 133.88 108.185 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C4"
-			(at 2.54 -2.3 0)
+			(at 2.54 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "37ddc79c-f652-45aa-9396-e617ca8450cf")
+			(uuid "7452faaf-a1a1-4de2-8ed4-05582e1e3cb5")
 			(effects
 				(font
 					(size 1 1)
@@ -11951,9 +11955,9 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 2.54 2.3 0)
+			(at 2.54 2.3 90)
 			(layer "F.Fab")
-			(uuid "4e48aba0-28f0-4b77-9639-5ebd02dcc38e")
+			(uuid "78238ba1-c57b-43bd-9945-f10262f3ddbe")
 			(effects
 				(font
 					(size 1 1)
@@ -11962,10 +11966,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8f472c55-538a-4044-8999-3455a74996c0")
+			(uuid "4383e9fb-29f4-4920-abf5-0e280974d2c1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11973,10 +11977,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a656bbe7-5165-485c-9b2d-3db8ef4e4277")
+			(uuid "e13c87a7-dd9d-4346-a1eb-e368af3cf646")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11986,14 +11990,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.74 -1.15)
-			(end 0.74 1.15)
+			(start 4.34 -1.15)
+			(end 4.34 1.15)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "bb430768-d59f-4e0d-85fa-312ff5923c31")
+			(uuid "9f4e0ac3-97c9-4132-b93a-91f9a2b7c912")
 		)
 		(fp_line
 			(start 0.74 -1.15)
@@ -12006,6 +12010,16 @@
 			(uuid "f47a733b-397a-4561-8aeb-b90221b8d689")
 		)
 		(fp_line
+			(start 0.74 -1.15)
+			(end 0.74 1.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bb430768-d59f-4e0d-85fa-312ff5923c31")
+		)
+		(fp_line
 			(start 0.74 1.15)
 			(end 4.34 1.15)
 			(stroke
@@ -12014,16 +12028,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "afd1f213-0321-45ef-beac-e8dd657cb533")
-		)
-		(fp_line
-			(start 4.34 -1.15)
-			(end 4.34 1.15)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "9f4e0ac3-97c9-4132-b93a-91f9a2b7c912")
 		)
 		(fp_rect
 			(start -1.05 -1.4)
@@ -12048,7 +12052,7 @@
 			(uuid "f8344e7b-d66c-422d-8254-2f7944bc6193")
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -12057,7 +12061,7 @@
 			(uuid "91e1810e-6dcf-445b-a636-78c7a0244b80")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 0)
+			(at 5.08 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -12070,13 +12074,13 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "f865d370-83ae-4735-a72f-9203153e59ed")
-		(at 43.62 42)
+		(at 113.835 102.47)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C11"
 			(at 1 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "a626e5fd-0b04-4405-92ef-c68c2689c942")
+			(uuid "4a3f0517-bb7d-4e57-b3e7-29bc6bef7bfd")
 			(effects
 				(font
 					(size 1 1)
@@ -12087,7 +12091,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
-			(uuid "48dfd907-5a54-4fa1-90be-eefa12a77d9c")
+			(uuid "7490a898-3f0d-4d7c-abc9-5655499f7bf1")
 			(effects
 				(font
 					(size 1 1)
@@ -12099,7 +12103,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7061b620-b1cb-49c2-bfb0-c3eab10c7578")
+			(uuid "a2ac9693-7d94-40f9-a9c1-c015d6c84699")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12110,7 +12114,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f09e6d75-ef37-4c43-b12f-8d42ca747063")
+			(uuid "158476af-5ae2-4a13-ba18-87f722f6e88d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12207,44 +12211,44 @@
 		)
 	)
 	(gr_line
-		(start 0 0)
-		(end 62.5 0)
+		(start 76.3 60.68)
+		(end 136.2 60.68)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "616321e1-3211-475c-99c7-0d421a1997ff")
+		(uuid "c279d6ae-996e-4a34-8e75-06471bb32edb")
 	)
 	(gr_line
-		(start 0 73.5)
-		(end 0 0)
+		(start 76.3 134.4)
+		(end 76.3 60.68)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "89b1361f-69ef-41d5-acc6-cbb5d276a539")
+		(uuid "96f5e90a-4f4b-431e-aea1-44c44495e157")
 	)
 	(gr_line
-		(start 62.5 0)
-		(end 62.5 73.5)
+		(start 136.2 60.68)
+		(end 136.2 134.4)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "3bd3ebf9-4746-4621-a024-8079bfa6cef4")
+		(uuid "f1662108-2005-47d2-b063-a22dacb89b0b")
 	)
 	(gr_line
-		(start 62.5 73.5)
-		(end 0 73.5)
+		(start 136.2 134.4)
+		(end 76.3 134.4)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "c1760d04-9c48-4b57-91eb-95c15d71df84")
+		(uuid "fd7c8188-0a7c-4608-9ebd-1d5a22f6364d")
 	)
 	(embedded_fonts no)
 )
