@@ -1,0 +1,1406 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4ac519a8-b17e-56d1-ba58-5d0b1566290a")
+	(paper "A4")
+	(title_block
+		(title "THAT1646 Figure 5 Channel")
+		(date "2026-08-22")
+		(rev "1.0")
+		(comment 1 "Topology reproduced from Figure 5 of THAT document 600078 Rev. 07")
+		(comment 2 "THAT1646W16-U, +/-15 V, TASCAM/AES59 outputs")
+	)
+	(lib_symbols
+		(symbol "Device:C"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "THAT_Custom:THAT1646W16"
+			(pin_names
+				(offset 0.65)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "THAT1646W16-U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "THAT_1606-1646_Datasheet.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Balanced line driver, wide SOIC-16"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "THAT Corporation"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "THAT1646W16-U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "THAT1646W16_0_1"
+				(polyline
+					(pts
+						(xy -12.7 -17.78) (xy -12.7 17.78) (xy 17.78 0) (xy -12.7 -17.78)
+					)
+					(stroke
+						(width 0.5)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "THAT1646W16_1_1"
+				(pin output line
+					(at 27.94 -7.62 180)
+					(length 23.24)
+					(name "Out-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 -2.54 180)
+					(length 19)
+					(name "Sns-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 -22.86 90)
+					(length 5.08)
+					(name "Gnd"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 0 0)
+					(length 7.62)
+					(name "In"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -1.27 -22.86 90)
+					(length 5.08)
+					(name "Vee"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 22.86 270)
+					(length 5.08)
+					(name "Vcc"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 2.54 180)
+					(length 19)
+					(name "Sns+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 7.62 180)
+					(length 23.24)
+					(name "Out+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "W16 package pin mapping: Out- 3, Sns- 4, GND 5, IN 6, VEE 11, VCC 12, Sns+ 13, Out+ 14"
+		(exclude_from_sim no)
+		(at 48.26 149.86 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "216e36a1-b9de-5012-9d58-220b3f2793fa")
+	)
+	(text "Figure 5 - THAT1646 with common-mode offset reduction"
+		(exclude_from_sim no)
+		(at 72.39 143.51 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "e4f7f07c-b307-5a76-b7ca-56121fca4463")
+	)
+	(wire
+		(pts
+			(xy 151.13 102.87) (xy 151.13 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0509ea86-e0a5-5e94-a664-9596d160794d")
+	)
+	(wire
+		(pts
+			(xy 138.43 102.87) (xy 171.45 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f126e7d-d170-5838-8d72-8b14ea6f7977")
+	)
+	(wire
+		(pts
+			(xy 96.52 72.39) (xy 96.52 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f77eaaa-6076-5e45-b9e3-79b0787987c3")
+	)
+	(wire
+		(pts
+			(xy 101.6 118.11) (xy 101.6 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32cec5e5-b93c-5e92-83e9-ffe00d721fc6")
+	)
+	(wire
+		(pts
+			(xy 54.61 95.25) (xy 90.17 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ccfb44e-f1ee-52c0-9177-804effbb50b0")
+	)
+	(wire
+		(pts
+			(xy 143.51 92.71) (xy 143.51 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "472f2b9d-e12f-5edd-9556-6fd83abd6370")
+	)
+	(wire
+		(pts
+			(xy 105.41 55.88) (xy 105.41 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47d34d17-bb51-5ea9-b371-2a56fe734b69")
+	)
+	(wire
+		(pts
+			(xy 105.41 72.39) (xy 105.41 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "533035fb-af3a-51b3-8778-05f6dc23d0b3")
+	)
+	(wire
+		(pts
+			(xy 138.43 97.79) (xy 143.51 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61549b1e-e663-5c8b-8277-9cabe48d36ad")
+	)
+	(wire
+		(pts
+			(xy 105.41 72.39) (xy 96.52 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "687c9d06-4ad3-5976-a56c-8b99470299de")
+	)
+	(wire
+		(pts
+			(xy 138.43 87.63) (xy 171.45 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bda7543-517b-5a4c-a0a9-c3b91c32733e")
+	)
+	(wire
+		(pts
+			(xy 138.43 102.87) (xy 151.13 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85f10f60-efe4-5fed-8232-4f89a7b45d69")
+	)
+	(wire
+		(pts
+			(xy 109.22 118.11) (xy 96.52 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97548687-60ae-586e-89ea-9b3cd952ad19")
+	)
+	(wire
+		(pts
+			(xy 96.52 118.11) (xy 96.52 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fa51ce8-3adf-5a52-af45-7f75bab05e01")
+	)
+	(wire
+		(pts
+			(xy 96.52 73.66) (xy 87.63 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fb7f471-1781-50fa-b43e-c46a74d902b6")
+	)
+	(wire
+		(pts
+			(xy 87.63 81.28) (xy 87.63 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa6e50a0-7029-5a9e-9efc-4589c6689906")
+	)
+	(wire
+		(pts
+			(xy 96.52 109.22) (xy 87.63 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad67701f-56dc-57eb-b5eb-b9b1a7f4e161")
+	)
+	(wire
+		(pts
+			(xy 87.63 116.84) (xy 87.63 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbd15129-8317-5dd5-a9c3-acd967439367")
+	)
+	(wire
+		(pts
+			(xy 109.22 134.62) (xy 109.22 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5415a0f-49f2-5be9-a615-ccdf337ef18d")
+	)
+	(wire
+		(pts
+			(xy 58.42 129.54) (xy 69.85 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdebc206-c48c-5dd7-aebf-a6e64ed042e1")
+	)
+	(wire
+		(pts
+			(xy 138.43 92.71) (xy 143.51 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5d163ef-534b-5f98-b9f4-509b79c30355")
+	)
+	(wire
+		(pts
+			(xy 151.13 87.63) (xy 151.13 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f45c0ed2-7e90-599a-a157-8295f93e4383")
+	)
+	(wire
+		(pts
+			(xy 143.51 97.79) (xy 143.51 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f814eb7e-e0e6-5af4-9269-3f9f71bf65c8")
+	)
+	(wire
+		(pts
+			(xy 138.43 87.63) (xy 151.13 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd3f0b05-0540-51b2-998e-9849c85c83d0")
+	)
+	(label "GND"
+		(at 87.63 119.38 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6b6740ed-4cca-5af2-928f-1cee0c757ef4")
+	)
+	(label "GND"
+		(at 87.63 83.82 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b1f121a3-8822-5d50-b026-1f3c39d1cc09")
+	)
+	(label "GND"
+		(at 69.85 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f0b821b5-608f-559a-82f4-2949d83863d7")
+	)
+	(label "GND"
+		(at 101.6 124.46 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f8c2a772-c3c1-53e0-a627-4949c79d9f89")
+	)
+	(hierarchical_label "IN"
+		(shape input)
+		(at 54.61 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "15cdb330-ad0e-57e0-bee9-2ff1f7b906a2")
+	)
+	(hierarchical_label "OUT-"
+		(shape output)
+		(at 171.45 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "232cad79-ef52-58fe-9659-62daa1234cb8")
+	)
+	(hierarchical_label "+15V"
+		(shape input)
+		(at 105.41 55.88 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "45325394-ac18-5bcb-b182-cc9b48765869")
+	)
+	(hierarchical_label "-15V"
+		(shape input)
+		(at 109.22 134.62 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5933ffe4-16a9-5625-992e-e589b7e1d9cb")
+	)
+	(hierarchical_label "GND"
+		(shape bidirectional)
+		(at 58.42 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "76c2612d-5bd5-53de-926a-bd000b6609a0")
+	)
+	(hierarchical_label "OUT+"
+		(shape output)
+		(at 171.45 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cbf9383a-8bd3-541d-b1c2-a5a6341d07d8")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 87.63 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86e59af0-4cc8-5758-b4a3-86937752d48e")
+		(property "Reference" "C4"
+			(at 82.55 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 80.01 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 87.63 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 87.63 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 87.63 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0668afb5-0ab7-553e-a75c-c37299b143dd")
+		)
+		(pin "2"
+			(uuid "008a871b-6c8a-5461-97cd-b497b690142f")
+		)
+		(instances
+			(project "THAT1646_8ch"
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/09427cc0-3a1d-5779-9ab2-6da1e606e3b7"
+					(reference "C14")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/0d49f2ba-b274-5c3a-b6ac-49b972fcb53a"
+					(reference "C4")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/221c7fb7-0439-5088-aea4-0a0c21451c9b"
+					(reference "C34")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/6eae9af9-60e1-59f1-a725-d5325c6634cf"
+					(reference "C19")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/c69e878b-991f-591f-af2f-0a6cd70e50c8"
+					(reference "C24")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/cd1860f2-c243-5949-b32d-8ffc88610fc0"
+					(reference "C39")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/df5886ee-6f27-5e04-84ed-0fe7be572bb5"
+					(reference "C29")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/ef48bac1-1350-5a90-8e3e-7d7fcaa5730f"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 147.32 114.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a0885aa3-31e3-5ecf-a6d4-7bfc6bab5c6e")
+		(property "Reference" "C2"
+			(at 147.32 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10u NP"
+			(at 147.32 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.8"
+			(at 147.32 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "Non-polar electrolytic"
+			(at 147.32 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25 V min"
+			(at 147.32 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "81d9a2d5-58bf-5c1d-a099-bb46a613bc1d")
+		)
+		(pin "2"
+			(uuid "0e9963c5-c76f-5f90-9505-68ef9dc7f554")
+		)
+		(instances
+			(project "THAT1646_8ch"
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/09427cc0-3a1d-5779-9ab2-6da1e606e3b7"
+					(reference "C12")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/0d49f2ba-b274-5c3a-b6ac-49b972fcb53a"
+					(reference "C2")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/221c7fb7-0439-5088-aea4-0a0c21451c9b"
+					(reference "C32")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/6eae9af9-60e1-59f1-a725-d5325c6634cf"
+					(reference "C17")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/c69e878b-991f-591f-af2f-0a6cd70e50c8"
+					(reference "C22")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/cd1860f2-c243-5949-b32d-8ffc88610fc0"
+					(reference "C37")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/df5886ee-6f27-5e04-84ed-0fe7be572bb5"
+					(reference "C27")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/ef48bac1-1350-5a90-8e3e-7d7fcaa5730f"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "THAT_Custom:THAT1646W16")
+		(at 110.49 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7b750d6-810e-56e4-b884-25305e0bfbfb")
+		(property "Reference" "U1"
+			(at 120.65 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "THAT1646W16-U"
+			(at 120.65 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+			(at 110.49 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "THAT_1606-1646_Datasheet.pdf"
+			(at 110.49 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "THAT Corporation"
+			(at 110.49 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "THAT1646W16-U"
+			(at 110.49 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "3747e8c3-0337-5d49-8e9c-5f1443006c03")
+		)
+		(pin "4"
+			(uuid "761575af-31aa-5d94-8343-32ff5453718b")
+		)
+		(pin "5"
+			(uuid "236bc653-0149-52ce-8325-0adb16f5858b")
+		)
+		(pin "6"
+			(uuid "f05d7c4b-bea1-5216-9b93-687707dfe7bb")
+		)
+		(pin "11"
+			(uuid "fa19389d-c780-55e6-861a-3adcbd6ee0b7")
+		)
+		(pin "12"
+			(uuid "830a30b6-16ed-5f42-82a3-a8d827044db4")
+		)
+		(pin "13"
+			(uuid "b29dffe8-cd40-5eca-bb80-5f3ba708db25")
+		)
+		(pin "14"
+			(uuid "f2962ca3-3e69-51a1-b123-551712352e7e")
+		)
+		(instances
+			(project "THAT1646_8ch"
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/09427cc0-3a1d-5779-9ab2-6da1e606e3b7"
+					(reference "U3")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/0d49f2ba-b274-5c3a-b6ac-49b972fcb53a"
+					(reference "U1")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/221c7fb7-0439-5088-aea4-0a0c21451c9b"
+					(reference "U7")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/6eae9af9-60e1-59f1-a725-d5325c6634cf"
+					(reference "U4")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/c69e878b-991f-591f-af2f-0a6cd70e50c8"
+					(reference "U5")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/cd1860f2-c243-5949-b32d-8ffc88610fc0"
+					(reference "U8")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/df5886ee-6f27-5e04-84ed-0fe7be572bb5"
+					(reference "U6")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/ef48bac1-1350-5a90-8e3e-7d7fcaa5730f"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 147.32 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c96e7a3c-2d00-5d37-aead-727bd1df92fc")
+		(property "Reference" "C1"
+			(at 147.32 69.85 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10u NP"
+			(at 147.32 72.39 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.8"
+			(at 147.32 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "Non-polar electrolytic"
+			(at 147.32 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25 V min"
+			(at 147.32 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d15820d-ee55-5d97-bec8-1adb74e9feef")
+		)
+		(pin "2"
+			(uuid "a273213b-1b1f-5c5c-aae0-9bd74fc9d99a")
+		)
+		(instances
+			(project "THAT1646_8ch"
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/09427cc0-3a1d-5779-9ab2-6da1e606e3b7"
+					(reference "C11")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/0d49f2ba-b274-5c3a-b6ac-49b972fcb53a"
+					(reference "C1")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/221c7fb7-0439-5088-aea4-0a0c21451c9b"
+					(reference "C31")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/6eae9af9-60e1-59f1-a725-d5325c6634cf"
+					(reference "C16")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/c69e878b-991f-591f-af2f-0a6cd70e50c8"
+					(reference "C21")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/cd1860f2-c243-5949-b32d-8ffc88610fc0"
+					(reference "C36")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/df5886ee-6f27-5e04-84ed-0fe7be572bb5"
+					(reference "C26")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/ef48bac1-1350-5a90-8e3e-7d7fcaa5730f"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 87.63 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d740dfba-17f2-5a71-889c-49e0027d6efb")
+		(property "Reference" "C5"
+			(at 82.55 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 80.01 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 87.63 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 87.63 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 87.63 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "21b7bd36-f166-56f9-886c-16b85bc988d6")
+		)
+		(pin "2"
+			(uuid "b7913a52-c508-5f18-845f-d2ae90131a30")
+		)
+		(instances
+			(project "THAT1646_8ch"
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/09427cc0-3a1d-5779-9ab2-6da1e606e3b7"
+					(reference "C15")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/0d49f2ba-b274-5c3a-b6ac-49b972fcb53a"
+					(reference "C5")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/221c7fb7-0439-5088-aea4-0a0c21451c9b"
+					(reference "C35")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/6eae9af9-60e1-59f1-a725-d5325c6634cf"
+					(reference "C20")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/c69e878b-991f-591f-af2f-0a6cd70e50c8"
+					(reference "C25")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/cd1860f2-c243-5949-b32d-8ffc88610fc0"
+					(reference "C40")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/df5886ee-6f27-5e04-84ed-0fe7be572bb5"
+					(reference "C30")
+					(unit 1)
+				)
+				(path "/88e463db-3048-592a-8d2a-8f64f1bf7c33/ef48bac1-1350-5a90-8e3e-7d7fcaa5730f"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
