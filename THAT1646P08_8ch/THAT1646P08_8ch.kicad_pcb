@@ -88,6 +88,7 @@
 		)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "081a1448-9b69-482f-a331-597e14b907f2")
 		(at 119.18 90.133 90)
@@ -1575,6 +1576,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "1a6edb5c-7205-4935-a1ed-765da9f17f87")
 		(at 128.335 94.224)
@@ -1715,6 +1717,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "20e9368e-044a-4dbb-b347-6ae08712f6f3")
 		(at 93.42 76.798)
@@ -1855,6 +1858,7 @@
 		)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "21e241d8-3f4c-4a32-8c32-0d015ea18611")
 		(at 133.78 90.133 90)
@@ -1990,6 +1994,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "33295fe9-2239-42a8-807f-9026cfbe8ac7")
 		(at 119.18 99.939 90)
@@ -2125,6 +2130,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "34157547-b8e3-4036-94d0-f1d69a2115a6")
 		(at 104.58 107.559 90)
@@ -2260,6 +2266,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "36e7a81a-d22d-45a5-80d1-ca061b12d247")
 		(at 108.02 94.224)
@@ -2876,6 +2883,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "41b6411b-64ae-4325-b360-1d93d03f39db")
 		(at 84.535 76.798)
@@ -3306,6 +3314,7 @@
 		)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "4763e0e5-5f8d-4a4a-8e12-f8d9876b6ff5")
 		(at 119.18 82.513 90)
@@ -3441,6 +3450,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "482902eb-4684-4060-8eae-79785455e818")
 		(at 119.18 107.559 90)
@@ -3576,6 +3586,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "50806c7b-0869-4922-b32b-52c84b7e95c1")
 		(at 89.98 82.513 90)
@@ -4001,7 +4012,6 @@
 		)
 	)
 	(footprint "DIP-8_W7.62mm"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "5671a179-8ea4-4ff7-b377-51a901187eb2")
 		(at 122.984858 81.633595)
@@ -4292,6 +4302,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "5a11f050-2016-4eee-9359-c9d85bf677e1")
 		(at 84.535 94.224)
@@ -4432,6 +4443,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "6266ad02-435a-4aae-a29b-916e4bb2ae5c")
 		(at 128.335 76.798)
@@ -4862,6 +4874,7 @@
 		)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "6ef1ab9c-2251-405f-b8f3-8d748f9ff319")
 		(at 133.78 107.559 90)
@@ -7070,6 +7083,7 @@
 		)
 	)
 	(footprint "DSUB-25_Socket_Horizontal_P2.77x2.54mm_EdgePinOffset9.40mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "84131d59-4e96-4a98-9d9d-844a462afa05")
 		(at 89.63 72.62 180)
@@ -8432,6 +8446,7 @@
 		)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "916e5e9f-aed7-46cc-9d16-1d8cc2b98c41")
 		(at 104.58 99.939 90)
@@ -8567,6 +8582,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "954e526e-c771-447a-8626-c6e8d8d1ff78")
 		(at 89.98 99.939 90)
@@ -8702,6 +8718,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "95895740-308b-4078-a957-457fbb044060")
 		(at 89.98 90.133 90)
@@ -8837,6 +8854,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "aa1f8f13-a43e-4d19-91c5-d362874e9910")
 		(at 89.98 107.559 90)
@@ -8972,6 +8990,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "ac1d2a9d-1f92-458f-81a3-9fd7a7ac09bb")
 		(at 122.62 76.798)
@@ -9112,6 +9131,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "ac23ac10-9d61-4c27-8d85-ac3caf05e60c")
 		(at 99.134999 76.798)
@@ -9541,6 +9561,7 @@
 		)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "ba641bc1-c8d1-434c-9edb-3891df0b2368")
 		(at 133.78 82.513 90)
@@ -9966,6 +9987,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "c51b0916-1e33-43d4-aec9-d115aaf3e853")
 		(at 78.82 94.224)
@@ -10106,6 +10128,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "c980d497-e733-4f65-8605-6ed57484a690")
 		(at 99.134999 94.224)
@@ -10246,6 +10269,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "d895f268-38b6-48e2-bb89-aef620f49f7d")
 		(at 93.42 94.224)
@@ -10386,6 +10410,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "d8dd241f-32e3-4fdc-b6ef-a2e61a703666")
 		(at 108.02 76.798)
@@ -11292,6 +11317,7 @@
 		)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "e3330344-c9e5-4f62-af62-7c713acfdd20")
 		(at 104.58 82.513 90)
@@ -11427,6 +11453,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "e3cd0ddd-9c6f-4fb5-96fb-9c75232aea0f")
 		(at 104.58 90.133 90)
@@ -11562,6 +11589,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "e4b26e50-718f-406e-8948-195e7684169f")
 		(at 122.62 94.224)
@@ -11702,6 +11730,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "e51664ec-cf94-4dfe-9723-5631ee029e29")
 		(at 113.735 76.798)
@@ -11842,6 +11871,7 @@
 		)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "ebe6ac00-2fde-4de3-ac3a-b14a214d6825")
 		(at 78.82 76.798)
@@ -11982,6 +12012,7 @@
 		)
 	)
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "eff1ce76-c12c-4b14-85f6-4515b418da9e")
 		(at 133.78 99.939 90)
@@ -12117,6 +12148,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "f865d370-83ae-4735-a72f-9203153e59ed")
 		(at 113.735 94.224)
