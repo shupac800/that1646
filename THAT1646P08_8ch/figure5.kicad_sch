@@ -463,46 +463,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 102.87) (xy 151.13 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23251fdc-af22-5834-afa4-8c8284a5fcc8")
-	)
-	(wire
-		(pts
-			(xy 138.43 87.63) (xy 151.13 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2930e321-99a5-5eee-8150-1472cc3f1ffb")
-	)
-	(wire
-		(pts
-			(xy 138.43 97.79) (xy 143.51 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32b18ff2-09e7-52a2-997e-a6d2ea003bae")
-	)
-	(wire
-		(pts
-			(xy 138.43 102.87) (xy 171.45 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e13e1c2-c29f-57e1-8bf8-9c63f3939a54")
-	)
-	(wire
-		(pts
 			(xy 105.41 55.88) (xy 105.41 72.39)
 		)
 		(stroke
@@ -510,16 +470,6 @@
 			(type default)
 		)
 		(uuid "58a2544c-e036-5b78-8273-5153f02fd5ba")
-	)
-	(wire
-		(pts
-			(xy 138.43 87.63) (xy 171.45 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5939eb95-4024-540e-91b7-301ef4c482e1")
 	)
 	(wire
 		(pts
@@ -553,26 +503,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 102.87) (xy 151.13 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "974ab5d7-8868-541b-aaf6-df2cebb8b9dd")
-	)
-	(wire
-		(pts
-			(xy 151.13 87.63) (xy 151.13 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97ea4870-49f3-5ae5-9a8a-920338c06c12")
-	)
-	(wire
-		(pts
 			(xy 54.61 95.25) (xy 90.17 95.25)
 		)
 		(stroke
@@ -590,36 +520,6 @@
 			(type default)
 		)
 		(uuid "b6c237d1-bf7d-5362-a634-2fadeed90569")
-	)
-	(wire
-		(pts
-			(xy 143.51 92.71) (xy 143.51 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b84fd2d7-7fd0-5dd5-beeb-c1735f1cf229")
-	)
-	(wire
-		(pts
-			(xy 138.43 92.71) (xy 143.51 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba952fd3-d273-5436-9f11-f6d7034af77b")
-	)
-	(wire
-		(pts
-			(xy 143.51 97.79) (xy 143.51 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e026898c-9be1-587c-91dc-9bb3bce6bb88")
 	)
 	(wire
 		(pts
@@ -670,6 +570,98 @@
 			(type default)
 		)
 		(uuid "f967c4dc-e4c6-5b34-8345-6b775b1ce249")
+	)
+	(wire
+		(pts
+			(xy 138.43 87.63) (xy 143.51 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfffefb4-24c3-4159-ba18-70b4b11e4baa")
+	)
+	(wire
+		(pts
+			(xy 151.13 87.63) (xy 171.45 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a315535-4c5e-4077-b480-0aed86fff727")
+	)
+	(wire
+		(pts
+			(xy 138.43 92.71) (xy 157.48 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98d089f5-0b16-4ba6-9fdf-15bc4898a190")
+	)
+	(wire
+		(pts
+			(xy 157.48 92.71) (xy 157.48 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "668b192d-adf0-4317-b6de-0471c4dfabe5")
+	)
+	(wire
+		(pts
+			(xy 138.43 102.87) (xy 143.51 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cf76ebb-c5a9-45a1-ab89-9cf72123a3ac")
+	)
+	(wire
+		(pts
+			(xy 151.13 102.87) (xy 171.45 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd80127b-f473-4e29-9d8f-999763a21725")
+	)
+	(wire
+		(pts
+			(xy 138.43 97.79) (xy 157.48 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eca479b-6498-4e39-97ba-135b3e0d1fa7")
+	)
+	(wire
+		(pts
+			(xy 157.48 97.79) (xy 157.48 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5516e16e-6884-44c0-9fea-9c8b1d75aba7")
+	)
+	(junction
+		(at 157.48 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9cd15b5e-c9e2-43d7-943a-b3a6408f5b16")
+	)
+	(junction
+		(at 157.48 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6193f478-401c-4d83-9cd6-7ca03ff14a91")
 	)
 	(label "GND"
 		(at 69.85 129.54 0)
@@ -1032,7 +1024,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 147.32 76.2 90)
+		(at 147.32 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1042,7 +1034,7 @@
 		(dnp no)
 		(uuid "afb81a71-777e-5b33-a246-ddf80d3590dd")
 		(property "Reference" "C1"
-			(at 147.32 69.85 90)
+			(at 147.32 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1052,7 +1044,7 @@
 			)
 		)
 		(property "Value" "10u NP"
-			(at 147.32 72.39 90)
+			(at 147.32 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1061,8 +1053,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
-			(at 147.32 76.2 0)
+		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm"
+			(at 147.32 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1073,7 +1065,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 76.2 0)
+			(at 147.32 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1084,7 +1076,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 76.2 0)
+			(at 147.32 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1094,7 +1086,7 @@
 			)
 		)
 		(property "Type" "Non-polar electrolytic"
-			(at 147.32 76.2 0)
+			(at 147.32 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1105,7 +1097,7 @@
 			)
 		)
 		(property "Voltage" "25 V min"
-			(at 147.32 76.2 0)
+			(at 147.32 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1277,7 +1269,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 147.32 114.3 90)
+		(at 147.32 102.87 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1287,7 +1279,7 @@
 		(dnp no)
 		(uuid "cbae9d0f-d51f-55e8-b8fc-08c2e325c3e7")
 		(property "Reference" "C2"
-			(at 147.32 119.38 90)
+			(at 147.32 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1297,7 +1289,7 @@
 			)
 		)
 		(property "Value" "10u NP"
-			(at 147.32 121.92 90)
+			(at 147.32 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1306,8 +1298,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
-			(at 147.32 114.3 0)
+		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm"
+			(at 147.32 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1318,7 +1310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 114.3 0)
+			(at 147.32 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1329,7 +1321,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 114.3 0)
+			(at 147.32 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1339,7 +1331,7 @@
 			)
 		)
 		(property "Type" "Non-polar electrolytic"
-			(at 147.32 114.3 0)
+			(at 147.32 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1350,7 +1342,7 @@
 			)
 		)
 		(property "Voltage" "25 V min"
-			(at 147.32 114.3 0)
+			(at 147.32 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
