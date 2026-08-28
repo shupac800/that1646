@@ -90,7 +90,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "081a1448-9b69-482f-a331-597e14b907f2")
-		(at 119.28 90.17 90)
+		(at 119.18 90.133 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C20"
@@ -107,6 +107,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "a2af0286-2e79-4070-82f5-1706afb67826")
 			(effects
 				(font
@@ -222,9 +223,10 @@
 		(embedded_fonts no)
 	)
 	(footprint "CP_Radial_D5.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "0a677003-58ad-423a-9b60-89430e067cb6")
-		(at 89.214888 130.81)
+		(at 87.704267 114.728524)
 		(descr "CP, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=7mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.00mm diameter 5mm height 7mm Electrolytic Capacitor")
 		(property "Reference" "C41"
@@ -241,6 +243,7 @@
 		(property "Value" "47u 25V"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "af154509-c9d7-48c1-a855-640cb59a995f")
 			(effects
 				(font
@@ -1574,7 +1577,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "1a6edb5c-7205-4935-a1ed-765da9f17f87")
-		(at 128.435 102.47)
+		(at 128.335 94.224)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C1"
@@ -1591,6 +1594,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "6dd33320-b25e-48e0-babd-3c5d6073e13c")
 			(effects
 				(font
@@ -1713,7 +1717,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "20e9368e-044a-4dbb-b347-6ae08712f6f3")
-		(at 93.52 76.835)
+		(at 93.42 76.798)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C27"
@@ -1730,6 +1734,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "a0f1a883-ef13-4de3-be49-86d834b01d3b")
 			(effects
 				(font
@@ -1852,7 +1857,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "21e241d8-3f4c-4a32-8c32-0d015ea18611")
-		(at 133.88 90.17 90)
+		(at 133.78 90.133 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C10"
@@ -1869,6 +1874,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "de93fba1-74dd-4a5e-b480-428f3d1a3481")
 			(effects
 				(font
@@ -1986,7 +1992,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "33295fe9-2239-42a8-807f-9026cfbe8ac7")
-		(at 119.28 108.185 90)
+		(at 119.18 99.939 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C14"
@@ -2003,6 +2009,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "46082b11-3260-4dac-876c-bbda0000b4d5")
 			(effects
 				(font
@@ -2120,7 +2127,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "34157547-b8e3-4036-94d0-f1d69a2115a6")
-		(at 104.68 115.805 90)
+		(at 104.58 107.559 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C25"
@@ -2137,6 +2144,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "7a0f7606-9d9a-4b97-8bbf-4223b7512e84")
 			(effects
 				(font
@@ -2254,7 +2262,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "36e7a81a-d22d-45a5-80d1-ca061b12d247")
-		(at 108.12 102.47)
+		(at 108.02 94.224)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C12"
@@ -2271,6 +2279,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "ebcb6385-29fb-48f8-bbbb-fbfc349abda3")
 			(effects
 				(font
@@ -2391,9 +2400,10 @@
 		)
 	)
 	(footprint "JST_PH_S8B-PH-K_1x08_P2.00mm_Horizontal"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "418d9dde-da28-455d-9781-96b18a20e147")
-		(at 99.08 126.680001)
+		(at 99.045 110.688771)
 		(descr "JST PH series connector, S8B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH horizontal")
 		(property "Reference" "J3"
@@ -2410,6 +2420,7 @@
 		(property "Value" "CH5-8 INPUT (2.0mm JST)"
 			(at 7 7.45 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "882b4db0-e0c8-491d-ada6-1269d063867f")
 			(effects
 				(font
@@ -2867,7 +2878,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "41b6411b-64ae-4325-b360-1d93d03f39db")
-		(at 84.634999 76.835)
+		(at 84.535 76.798)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C36"
@@ -2884,6 +2895,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "f0058ac9-487c-403b-9f12-baa0ba1592b1")
 			(effects
 				(font
@@ -3006,7 +3018,7 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "4273af8d-f77c-4f83-b5d6-c3b6d4ae49b4")
-		(at 108.485 107.68)
+		(at 108.385 99.06)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U3"
@@ -3023,6 +3035,7 @@
 		(property "Value" "THAT1646P08-U"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "9f38db21-ee62-4460-8bed-6d2985eebb88")
 			(effects
 				(font
@@ -3201,7 +3214,7 @@
 			)
 		)
 		(point
-			(at 112.295 111.49)
+			(at 112.195 102.87)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "d82a0cbe-1adb-47a5-a968-1d122eb6fd68")
@@ -3295,7 +3308,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "4763e0e5-5f8d-4a4a-8e12-f8d9876b6ff5")
-		(at 119.28 82.55 90)
+		(at 119.18 82.513 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C19"
@@ -3312,6 +3325,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "21a5f5d8-8dad-4134-9334-b3a896bf6b25")
 			(effects
 				(font
@@ -3429,7 +3443,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "482902eb-4684-4060-8eae-79785455e818")
-		(at 119.28 115.805 90)
+		(at 119.18 107.559 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C15"
@@ -3446,6 +3460,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "f3236e5d-cbda-48d6-b732-c8f84827901a")
 			(effects
 				(font
@@ -3563,7 +3578,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "50806c7b-0869-4922-b32b-52c84b7e95c1")
-		(at 90.08 82.55 90)
+		(at 89.98 82.513 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C39"
@@ -3580,6 +3595,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "6384a1e9-a2eb-43fe-bc41-eb0db113bc77")
 			(effects
 				(font
@@ -3697,7 +3713,7 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "54d4a721-26b1-4049-a812-4d93d86490d5")
-		(at 79.285 82.045)
+		(at 79.185 81.634)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U8"
@@ -3893,7 +3909,7 @@
 			)
 		)
 		(point
-			(at 83.095 85.855)
+			(at 82.995 85.444)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "f858fc9c-211b-47e8-8f68-0777bb7a972e")
@@ -3985,9 +4001,10 @@
 		)
 	)
 	(footprint "DIP-8_W7.62mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "5671a179-8ea4-4ff7-b377-51a901187eb2")
-		(at 123.085 82.045)
+		(at 122.984858 81.633595)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U2"
@@ -4183,7 +4200,7 @@
 			)
 		)
 		(point
-			(at 126.895 85.855)
+			(at 126.794858 85.443595)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "88fe0a74-2513-46d7-ae9e-1dece1160be5")
@@ -4277,7 +4294,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "5a11f050-2016-4eee-9359-c9d85bf677e1")
-		(at 84.634999 102.47)
+		(at 84.535 94.224)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C31"
@@ -4294,6 +4311,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "9f9a8def-372a-4cf1-a588-fb6af5ee49f0")
 			(effects
 				(font
@@ -4416,7 +4434,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "6266ad02-435a-4aae-a29b-916e4bb2ae5c")
-		(at 128.435 76.835)
+		(at 128.335 76.798)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C6"
@@ -4433,6 +4451,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "37f39d28-4fc0-4102-982b-392913b88069")
 			(effects
 				(font
@@ -4555,7 +4574,7 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "6a51aa74-aa07-4e75-b2b9-c0900981999e")
-		(at 108.485 82.045)
+		(at 108.385 81.634)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U4"
@@ -4751,7 +4770,7 @@
 			)
 		)
 		(point
-			(at 112.295 85.855)
+			(at 112.195 85.444)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "41a63408-4062-4986-866c-8d4d0040829f")
@@ -4845,7 +4864,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "6ef1ab9c-2251-405f-b8f3-8d748f9ff319")
-		(at 133.88 115.805 90)
+		(at 133.78 107.559 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C5"
@@ -4862,6 +4881,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "7464f1f4-fa19-4fcb-8ee2-867755318491")
 			(effects
 				(font
@@ -4979,7 +4999,7 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "6f7805a3-453b-4f50-ace9-15f7fcf48d60")
-		(at 79.285 107.68)
+		(at 79.185 99.06)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U7"
@@ -4996,6 +5016,7 @@
 		(property "Value" "THAT1646P08-U"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "616fd82d-a225-4d29-afc1-a4059e661474")
 			(effects
 				(font
@@ -5174,7 +5195,7 @@
 			)
 		)
 		(point
-			(at 83.095 111.49)
+			(at 82.995 102.87)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "7d800aa0-9574-4c82-96bf-1b8a1320e557")
@@ -5266,13 +5287,14 @@
 		)
 	)
 	(footprint "JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "7a6e7247-26b2-411c-9fdd-70e7db9a0cd4")
-		(at 80.55 126.680001)
+		(at 79.0686 110.688771)
 		(descr "JST PH series connector, S3B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH horizontal")
 		(property "Reference" "J10"
-			(at 2 -2.55 0)
+			(at 1.899858 -2.811267 0)
 			(layer "F.SilkS")
 			(uuid "eb6b752e-46aa-40e7-8d29-3853abdd890d")
 			(effects
@@ -5285,6 +5307,7 @@
 		(property "Value" "+15V / GND / -15V"
 			(at 2 7.45 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "fae1fefb-1093-4997-a565-31cc379d9be3")
 			(effects
 				(font
@@ -5643,7 +5666,7 @@
 			(uuid "12562321-07cb-48a4-9369-c6e47a5764d9")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2 2.5 0)
+			(at -0.640142 1.963732 0)
 			(layer "F.Fab")
 			(uuid "adc7b831-00db-4f1e-a35d-cb361940068d")
 			(effects
@@ -5695,9 +5718,10 @@
 		)
 	)
 	(footprint "CP_Radial_D5.0mm_P2.00mm"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "7e682465-6f27-4b90-8002-9c1894f45541")
-		(at 91.754888 125.095)
+		(at 92.445919 111.435082)
 		(descr "CP, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=7mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.00mm diameter 5mm height 7mm Electrolytic Capacitor")
 		(property "Reference" "C42"
@@ -5714,6 +5738,7 @@
 		(property "Value" "47u 25V"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "082857cc-d9cf-4e01-9fc7-55e101634727")
 			(effects
 				(font
@@ -7047,7 +7072,7 @@
 	(footprint "DSUB-25_Socket_Horizontal_P2.77x2.54mm_EdgePinOffset9.40mm"
 		(layer "F.Cu")
 		(uuid "84131d59-4e96-4a98-9d9d-844a462afa05")
-		(at 88.645 72.620001 180)
+		(at 89.63 72.62 180)
 		(descr "25-pin D-Sub connector, horizontal/angled (90 deg), THT-mount, socket (female), pitch 2.77x2.54mm, pin-PCB-offset 9.4mm, see https://docs.rs-online.com/02d6/0900766b81585df2.pdf")
 		(tags "25-pin D-Sub connector horizontal angled 90deg THT socket pitch 2.77x2.54mm pin-PCB-offset 9.4mm")
 		(property "Reference" "J1"
@@ -8163,7 +8188,7 @@
 			)
 		)
 		(point
-			(at 105.265 60.680001)
+			(at 106.25 60.68)
 			(size 2)
 			(layer "F.Fab")
 			(uuid "bb2fdff6-f09a-4c7d-89f2-d949d4b6fce2")
@@ -8409,7 +8434,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "916e5e9f-aed7-46cc-9d16-1d8cc2b98c41")
-		(at 104.68 108.185 90)
+		(at 104.58 99.939 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C24"
@@ -8426,6 +8451,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "5c049db4-f5c4-4ee4-9295-be2ffabd2bb1")
 			(effects
 				(font
@@ -8543,7 +8569,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "954e526e-c771-447a-8626-c6e8d8d1ff78")
-		(at 90.08 108.185 90)
+		(at 89.98 99.939 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C34"
@@ -8560,6 +8586,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "3691ca4f-f369-4c9a-9670-64f182591b20")
 			(effects
 				(font
@@ -8677,7 +8704,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "95895740-308b-4078-a957-457fbb044060")
-		(at 90.08 90.17 90)
+		(at 89.98 90.133 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C40"
@@ -8694,6 +8721,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "0b37a5eb-6d2f-4d87-acc4-02cabc5ff433")
 			(effects
 				(font
@@ -8811,7 +8839,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "aa1f8f13-a43e-4d19-91c5-d362874e9910")
-		(at 90.08 115.805 90)
+		(at 89.98 107.559 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C35"
@@ -8828,6 +8856,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "c9dfe19e-240a-400b-b982-269de9624e6f")
 			(effects
 				(font
@@ -8945,7 +8974,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "ac1d2a9d-1f92-458f-81a3-9fd7a7ac09bb")
-		(at 122.72 76.835)
+		(at 122.62 76.798)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C7"
@@ -8962,6 +8991,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "3e216f94-7435-4749-87e4-504c5aa67a67")
 			(effects
 				(font
@@ -9084,7 +9114,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "ac23ac10-9d61-4c27-8d85-ac3caf05e60c")
-		(at 99.235 76.835)
+		(at 99.134999 76.798)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C26"
@@ -9223,7 +9253,7 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "af6d9c71-2619-4d27-b72e-fa2681bddf36")
-		(at 123.085 107.68)
+		(at 122.985 99.06)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U1"
@@ -9240,6 +9270,7 @@
 		(property "Value" "THAT1646P08-U"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "6c109d53-7f60-4721-9e59-c7cc60a05c6b")
 			(effects
 				(font
@@ -9418,7 +9449,7 @@
 			)
 		)
 		(point
-			(at 126.895 111.49)
+			(at 126.795 102.87)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "c9d7a132-595c-474b-a35e-bd2636710239")
@@ -9512,7 +9543,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "ba641bc1-c8d1-434c-9edb-3891df0b2368")
-		(at 133.88 82.55 90)
+		(at 133.78 82.513 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C9"
@@ -9529,6 +9560,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "5018ec32-6bbc-4f6a-9a61-13e75be15c0b")
 			(effects
 				(font
@@ -9646,7 +9678,7 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "c02e8726-8ebd-4839-b1b3-2d7a5cf4ba85")
-		(at 93.885 82.045)
+		(at 93.785 81.634)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U6"
@@ -9842,7 +9874,7 @@
 			)
 		)
 		(point
-			(at 97.695 85.855)
+			(at 97.595 85.444)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "b1dd964d-5c3b-4db5-908c-92491d672d29")
@@ -9936,7 +9968,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "c51b0916-1e33-43d4-aec9-d115aaf3e853")
-		(at 78.92 102.47)
+		(at 78.82 94.224)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C32"
@@ -9953,6 +9985,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "6151a050-46e4-4d50-a5c1-55904c439fff")
 			(effects
 				(font
@@ -10075,7 +10108,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "c980d497-e733-4f65-8605-6ed57484a690")
-		(at 99.235 102.47)
+		(at 99.134999 94.224)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C21"
@@ -10092,6 +10125,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "b21e093e-cd2a-4c25-b6aa-5238ac220666")
 			(effects
 				(font
@@ -10214,7 +10248,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "d895f268-38b6-48e2-bb89-aef620f49f7d")
-		(at 93.52 102.47)
+		(at 93.42 94.224)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C22"
@@ -10231,6 +10265,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "0a4f697a-d364-4f71-ac6d-651877c57319")
 			(effects
 				(font
@@ -10353,7 +10388,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "d8dd241f-32e3-4fdc-b6ef-a2e61a703666")
-		(at 108.12 76.835)
+		(at 108.02 76.798)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C17"
@@ -10370,6 +10405,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "f54992d3-7967-4d5b-b43f-4c780d32dbde")
 			(effects
 				(font
@@ -10490,13 +10526,14 @@
 		)
 	)
 	(footprint "JST_PH_S8B-PH-K_1x08_P2.00mm_Horizontal"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "daaf235e-5941-4f0e-b2b8-0d13a7d80756")
-		(at 118.68 126.680001)
+		(at 119.1536 110.688771)
 		(descr "JST PH series connector, S8B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH horizontal")
 		(property "Reference" "J2"
-			(at 7 -2.55 0)
+			(at 6.899858 -2.811267 0)
 			(layer "F.SilkS")
 			(uuid "b1bafb67-dd9c-444b-97e4-1b45e8e2c41b")
 			(effects
@@ -10509,6 +10546,7 @@
 		(property "Value" "CH1-4 INPUT (2.0mm JST)"
 			(at 7 7.45 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "072f9720-029b-4f65-8485-9526f8f51eb0")
 			(effects
 				(font
@@ -10867,7 +10905,7 @@
 			(uuid "e8fef41f-d18a-4c7f-b8af-c7038ffd34e3")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 7 2.5 0)
+			(at 6.899858 2.238733 0)
 			(layer "F.Fab")
 			(uuid "3ff3cbb6-bdc0-4861-ab36-be6e11c66737")
 			(effects
@@ -10966,7 +11004,7 @@
 	(footprint "DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "dafbf22c-6be6-4b1f-be30-ce1a0a144d98")
-		(at 93.885 107.68)
+		(at 93.785 99.06)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U5"
@@ -10983,6 +11021,7 @@
 		(property "Value" "THAT1646P08-U"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "05781df5-8466-489e-96b1-328a43ee972b")
 			(effects
 				(font
@@ -11161,7 +11200,7 @@
 			)
 		)
 		(point
-			(at 97.695 111.49)
+			(at 97.595 102.87)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "9eddd6fa-ad86-407a-acbb-bf991af6edcb")
@@ -11255,7 +11294,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "e3330344-c9e5-4f62-af62-7c713acfdd20")
-		(at 104.68 82.55 90)
+		(at 104.58 82.513 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C29"
@@ -11272,6 +11311,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "d1503668-253b-4cc2-bed1-0f724bb67cbf")
 			(effects
 				(font
@@ -11389,7 +11429,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "e3cd0ddd-9c6f-4fb5-96fb-9c75232aea0f")
-		(at 104.68 90.17 90)
+		(at 104.58 90.133 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C30"
@@ -11406,6 +11446,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "cf2ec9da-8fd8-459b-a560-3f811dfd48b0")
 			(effects
 				(font
@@ -11523,7 +11564,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "e4b26e50-718f-406e-8948-195e7684169f")
-		(at 122.72 102.47)
+		(at 122.62 94.224)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C2"
@@ -11540,6 +11581,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "65eb6009-1c9e-41ea-9dd7-8470c79a7ba7")
 			(effects
 				(font
@@ -11662,7 +11704,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "e51664ec-cf94-4dfe-9723-5631ee029e29")
-		(at 113.835 76.835)
+		(at 113.735 76.798)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C16"
@@ -11679,6 +11721,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "d6407a34-b1e8-4707-b7bc-fb8202263ebd")
 			(effects
 				(font
@@ -11801,7 +11844,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "ebe6ac00-2fde-4de3-ac3a-b14a214d6825")
-		(at 78.92 76.835)
+		(at 78.82 76.798)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C37"
@@ -11818,6 +11861,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "7e4bd1b0-c361-4159-a8fc-2454635e6149")
 			(effects
 				(font
@@ -11940,7 +11984,7 @@
 	(footprint "C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 		(layer "F.Cu")
 		(uuid "eff1ce76-c12c-4b14-85f6-4515b418da9e")
-		(at 133.88 108.185 90)
+		(at 133.78 99.939 90)
 		(descr "Vishay K series radial MLCC, e.g. K104K10X7RF5UH5, body 3.6 x 2.3 x 3.6 mm, lead spacing 5.08 mm")
 		(tags "capacitor MLCC radial THT vishay K-series")
 		(property "Reference" "C4"
@@ -11957,6 +12001,7 @@
 		(property "Value" "100n"
 			(at 2.54 2.3 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "78238ba1-c57b-43bd-9945-f10262f3ddbe")
 			(effects
 				(font
@@ -12074,7 +12119,7 @@
 	(footprint "C_Radial_D5.0mm_H11.0mm_P2.00mm"
 		(layer "F.Cu")
 		(uuid "f865d370-83ae-4735-a72f-9203153e59ed")
-		(at 113.835 102.47)
+		(at 113.735 94.224)
 		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 11mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C11"
@@ -12091,6 +12136,7 @@
 		(property "Value" "10u NP"
 			(at 1 3.75 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "7490a898-3f0d-4d7c-abc9-5655499f7bf1")
 			(effects
 				(font
@@ -12218,37 +12264,37 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "c279d6ae-996e-4a34-8e75-06471bb32edb")
+		(uuid "0ca49326-1542-4d5d-90fb-751f28bd2604")
 	)
 	(gr_line
-		(start 76.3 134.4)
+		(start 76.3 117.826)
 		(end 76.3 60.68)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "96f5e90a-4f4b-431e-aea1-44c44495e157")
+		(uuid "dca18b20-aff7-4e1b-9adf-fd371f4ccaab")
 	)
 	(gr_line
 		(start 136.2 60.68)
-		(end 136.2 134.4)
+		(end 136.2 117.826)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "f1662108-2005-47d2-b063-a22dacb89b0b")
+		(uuid "ef61ece6-a94e-4557-9041-1538b9846f69")
 	)
 	(gr_line
-		(start 136.2 134.4)
-		(end 76.3 134.4)
+		(start 136.2 117.826)
+		(end 76.3 117.826)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "fd7c8188-0a7c-4608-9ebd-1d5a22f6364d")
+		(uuid "854e445b-596e-4954-805f-6ca626e1e32b")
 	)
 	(embedded_fonts no)
 )
