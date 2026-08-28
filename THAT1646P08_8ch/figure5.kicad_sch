@@ -936,7 +936,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "THAT_Custom:C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 			(at 87.63 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -947,7 +947,18 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+				(property "MPN" "Vishay K104K10X7RF5UH5"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+(property "Datasheet" ""
 			(at 87.63 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -1181,7 +1192,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "THAT_Custom:C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
 			(at 87.63 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -1192,7 +1203,18 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+				(property "MPN" "Vishay K104K10X7RF5UH5"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+(property "Datasheet" ""
 			(at 87.63 113.03 0)
 			(hide yes)
 			(show_name no)
