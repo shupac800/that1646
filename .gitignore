@@ -1,0 +1,28 @@
+# KiCad
+
+# Per-user local state (window layout, open sheets, last view) - not shared
+*.kicad_prl
+
+# Auto-backup archives
+*-backups/
+
+# Autosave and recovery files
+_autosave-*
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_pro-bak
+*-rescue.lib
+*-rescue.dcm
+
+# Lock files from an open KiCad session
+~*.lck
+*.lck
+
+# Netlist / fabrication output
+*.net
+*.xml
+fp-info-cache
+gerbers/
+*.gbr
+*.gbrjob
+*.drl
