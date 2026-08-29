@@ -431,19 +431,27 @@
 		)
 		(uuid "89e91f12-66ce-554f-add2-999d4026de66")
 	)
-	(wire
-		(pts
-			(xy 109.22 118.11) (xy 96.52 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00544a1f-5d6a-5db1-8b17-9b5bd54fe49e")
+	(junction
+		(at 109.22 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0668aab5-fb1e-4be4-8079-85032a46c1ed")
+	)
+	(junction
+		(at 154.94 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "630f69c3-4c73-4681-a973-4084711d48c0")
+	)
+	(junction
+		(at 154.94 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e32811d8-23ef-42c1-a26c-4d6f3275dea6")
 	)
 	(wire
 		(pts
-			(xy 87.63 116.84) (xy 87.63 119.38)
+			(xy 87.63 130.81) (xy 87.63 133.35)
 		)
 		(stroke
 			(width 0)
@@ -453,13 +461,43 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 118.11) (xy 101.6 124.46)
+			(xy 154.94 92.71) (xy 154.94 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ff5452e-d7f5-4a17-a039-68d94ea1f40a")
+	)
+	(wire
+		(pts
+			(xy 101.6 118.11) (xy 101.6 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "17d00e08-1a97-5a19-a8f2-127b2f24727a")
+	)
+	(wire
+		(pts
+			(xy 138.43 92.71) (xy 143.51 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e85dca2-bd3b-4bde-9d27-92bcf36ddf4d")
+	)
+	(wire
+		(pts
+			(xy 151.13 97.79) (xy 154.94 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "575d263a-1128-47af-87bf-e183bff1ab34")
 	)
 	(wire
 		(pts
@@ -470,6 +508,26 @@
 			(type default)
 		)
 		(uuid "58a2544c-e036-5b78-8273-5153f02fd5ba")
+	)
+	(wire
+		(pts
+			(xy 154.94 97.79) (xy 154.94 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c7fd3f8-7a70-4f06-8692-e987cc452623")
+	)
+	(wire
+		(pts
+			(xy 87.63 119.38) (xy 109.22 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e8bb433-c0c4-4c60-91c4-7bba2ec93708")
 	)
 	(wire
 		(pts
@@ -493,13 +551,83 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 73.66) (xy 87.63 73.66)
+			(xy 154.94 102.87) (xy 171.45 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66b06cf5-55fb-46c0-b079-3c350babf3c8")
+	)
+	(wire
+		(pts
+			(xy 154.94 87.63) (xy 171.45 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b291ed5-4276-42ac-8068-bc3f133dbf1f")
+	)
+	(wire
+		(pts
+			(xy 138.43 97.79) (xy 143.51 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7802f8d1-fce2-4cf6-9590-d2af0b69798e")
+	)
+	(wire
+		(pts
+			(xy 138.43 102.87) (xy 154.94 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86308c1c-5b25-4b7c-9dd4-b7df84ee8cdf")
+	)
+	(wire
+		(pts
+			(xy 87.63 72.39) (xy 105.41 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "86d7d9f5-164e-599e-a817-c98bada5f357")
+	)
+	(wire
+		(pts
+			(xy 109.22 119.38) (xy 109.22 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ddec0d9-c1cf-4351-ac3c-01bbb6d8a1af")
+	)
+	(wire
+		(pts
+			(xy 87.63 72.39) (xy 87.63 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "905a1571-9533-4b05-a807-446ba7595e61")
+	)
+	(wire
+		(pts
+			(xy 109.22 118.11) (xy 109.22 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f24340e-7518-4d7f-a51d-d1e8548fa023")
 	)
 	(wire
 		(pts
@@ -513,155 +641,33 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 72.39) (xy 96.52 72.39)
+			(xy 138.43 87.63) (xy 154.94 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b6c237d1-bf7d-5362-a634-2fadeed90569")
+		(uuid "aafae3b3-dd9a-49ce-b47a-025907f86517")
 	)
 	(wire
 		(pts
-			(xy 105.41 72.39) (xy 105.41 72.39)
+			(xy 87.63 123.19) (xy 87.63 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e3d855b3-e2c3-5289-92bd-85b45c52f236")
+		(uuid "ac3e0dab-e81f-4298-82a3-9ca0e0781d0a")
 	)
 	(wire
 		(pts
-			(xy 96.52 118.11) (xy 96.52 109.22)
+			(xy 151.13 92.71) (xy 154.94 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e901ec01-8da9-5b34-b775-e247ff35c749")
-	)
-	(wire
-		(pts
-			(xy 96.52 109.22) (xy 87.63 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e94ec9ec-a2cf-5edd-b488-459b50363dd5")
-	)
-	(wire
-		(pts
-			(xy 109.22 134.62) (xy 109.22 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f87eb365-37a0-54dc-86f5-65e6eaf923a5")
-	)
-	(wire
-		(pts
-			(xy 96.52 72.39) (xy 96.52 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f967c4dc-e4c6-5b34-8345-6b775b1ce249")
-	)
-	(wire
-		(pts
-			(xy 138.43 87.63) (xy 143.51 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfffefb4-24c3-4159-ba18-70b4b11e4baa")
-	)
-	(wire
-		(pts
-			(xy 151.13 87.63) (xy 171.45 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a315535-4c5e-4077-b480-0aed86fff727")
-	)
-	(wire
-		(pts
-			(xy 138.43 92.71) (xy 157.48 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98d089f5-0b16-4ba6-9fdf-15bc4898a190")
-	)
-	(wire
-		(pts
-			(xy 157.48 92.71) (xy 157.48 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "668b192d-adf0-4317-b6de-0471c4dfabe5")
-	)
-	(wire
-		(pts
-			(xy 138.43 102.87) (xy 143.51 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cf76ebb-c5a9-45a1-ab89-9cf72123a3ac")
-	)
-	(wire
-		(pts
-			(xy 151.13 102.87) (xy 171.45 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd80127b-f473-4e29-9d8f-999763a21725")
-	)
-	(wire
-		(pts
-			(xy 138.43 97.79) (xy 157.48 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8eca479b-6498-4e39-97ba-135b3e0d1fa7")
-	)
-	(wire
-		(pts
-			(xy 157.48 97.79) (xy 157.48 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5516e16e-6884-44c0-9fea-9c8b1d75aba7")
-	)
-	(junction
-		(at 157.48 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9cd15b5e-c9e2-43d7-943a-b3a6408f5b16")
-	)
-	(junction
-		(at 157.48 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6193f478-401c-4d83-9cd6-7ca03ff14a91")
+		(uuid "d3b537ce-58b9-4af8-9fa4-7cccaa58ffd3")
 	)
 	(label "GND"
 		(at 69.85 129.54 0)
@@ -682,7 +688,7 @@
 		(uuid "5d1f5d78-f7c8-5ad6-9b6f-dc15452997e6")
 	)
 	(label "GND"
-		(at 87.63 119.38 90)
+		(at 87.63 133.35 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -691,7 +697,7 @@
 		(uuid "6ec5be93-c289-5040-9d89-56e330d49ea2")
 	)
 	(label "GND"
-		(at 101.6 124.46 90)
+		(at 101.6 133.35 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -771,7 +777,7 @@
 		(dnp no)
 		(uuid "180c4b7b-283b-5ab8-82a9-5f941166721e")
 		(property "Reference" "U1"
-			(at 120.65 119.38 0)
+			(at 115.57 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -781,7 +787,7 @@
 			)
 		)
 		(property "Value" "THAT1646P08-U"
-			(at 120.65 124.46 0)
+			(at 122.1558 109.5712 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -927,7 +933,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 80.01 78.74 0)
+			(at 81.6183 78.5767 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -947,18 +953,7 @@
 				)
 			)
 		)
-				(property "MPN" "Vishay K104K10X7RF5UH5"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-(property "Datasheet" ""
+		(property "Datasheet" ""
 			(at 87.63 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -971,6 +966,17 @@
 		)
 		(property "Description" ""
 			(at 87.63 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "Vishay K104K10X7RF5UH5"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1035,7 +1041,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 147.32 87.63 90)
+		(at 147.32 92.71 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1045,7 +1051,7 @@
 		(dnp no)
 		(uuid "afb81a71-777e-5b33-a246-ddf80d3590dd")
 		(property "Reference" "C1"
-			(at 147.32 81.28 90)
+			(at 147.32 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1055,7 +1061,7 @@
 			)
 		)
 		(property "Value" "10u NP"
-			(at 147.32 83.82 90)
+			(at 147.32 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1065,7 +1071,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm"
-			(at 147.32 87.63 0)
+			(at 147.32 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1076,7 +1082,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 87.63 0)
+			(at 147.32 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1087,7 +1093,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 87.63 0)
+			(at 147.32 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1097,7 +1103,7 @@
 			)
 		)
 		(property "Type" "Non-polar electrolytic"
-			(at 147.32 87.63 0)
+			(at 147.32 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1108,7 +1114,7 @@
 			)
 		)
 		(property "Voltage" "25 V min"
-			(at 147.32 87.63 0)
+			(at 147.32 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1163,7 +1169,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 87.63 113.03 0)
+		(at 87.63 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1173,7 +1179,7 @@
 		(dnp no)
 		(uuid "ca0d961c-5800-5fdf-9971-0940b597bf60")
 		(property "Reference" "C5"
-			(at 82.55 111.76 0)
+			(at 82.55 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1183,7 +1189,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 80.01 115.57 0)
+			(at 81.4552 128.0047 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1193,7 +1199,7 @@
 			)
 		)
 		(property "Footprint" "THAT_Custom:C_Rect_L3.6mm_W2.3mm_P5.08mm_Vishay_K"
-			(at 87.63 113.03 0)
+			(at 87.63 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1203,19 +1209,8 @@
 				)
 			)
 		)
-				(property "MPN" "Vishay K104K10X7RF5UH5"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-(property "Datasheet" ""
-			(at 87.63 113.03 0)
+		(property "Datasheet" ""
+			(at 87.63 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1226,7 +1221,18 @@
 			)
 		)
 		(property "Description" ""
-			(at 87.63 113.03 0)
+			(at 87.63 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "Vishay K104K10X7RF5UH5"
+			(at 0 13.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1236,7 +1242,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 87.63 113.03 0)
+			(at 87.63 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1291,7 +1297,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 147.32 102.87 90)
+		(at 147.32 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1301,7 +1307,7 @@
 		(dnp no)
 		(uuid "cbae9d0f-d51f-55e8-b8fc-08c2e325c3e7")
 		(property "Reference" "C2"
-			(at 147.32 107.95 90)
+			(at 147.32 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1311,7 +1317,7 @@
 			)
 		)
 		(property "Value" "10u NP"
-			(at 147.32 110.49 90)
+			(at 147.32 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1321,7 +1327,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm"
-			(at 147.32 102.87 0)
+			(at 147.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1332,7 +1338,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 102.87 0)
+			(at 147.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1343,7 +1349,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 102.87 0)
+			(at 147.32 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1353,7 +1359,7 @@
 			)
 		)
 		(property "Type" "Non-polar electrolytic"
-			(at 147.32 102.87 0)
+			(at 147.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1364,7 +1370,7 @@
 			)
 		)
 		(property "Voltage" "25 V min"
-			(at 147.32 102.87 0)
+			(at 147.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

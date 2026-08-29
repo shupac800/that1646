@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -511,6 +511,25 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -518,7 +537,16 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "power",
+        "pattern": "/+15V"
+      },
+      {
+        "netclass": "power",
+        "pattern": "/-15V"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -645,13 +673,54 @@
       {
         "filename": "THAT1646P08_8ch.kicad_sch",
         "name": "THAT1646P08_8ch",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "85a71c1c-2ab8-5e3f-8197-99738915df64"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "701f7f39-dd2d-5cfe-91e7-79db2e373c76",
+      "Channel 1 - Figure 5"
+    ],
+    [
+      "d8676d5e-7cf2-5917-8edf-1a0e88f8f7b0",
+      "Channel 2 - Figure 5"
+    ],
+    [
+      "8143c02b-c776-5fb9-bf9c-c6d4264b9cb6",
+      "Channel 3 - Figure 5"
+    ],
+    [
+      "8407993b-d420-510a-be35-c92f72c46683",
+      "Channel 4 - Figure 5"
+    ],
+    [
+      "aaabcb48-f6ce-5bfe-9b99-a7fe5c0acb49",
+      "Channel 5 - Figure 5"
+    ],
+    [
+      "e769a41d-f846-5e5f-814c-3c4a74740d42",
+      "Channel 6 - Figure 5"
+    ],
+    [
+      "a709eeaa-3ed0-57c1-8515-dbffd588cd76",
+      "Channel 7 - Figure 5"
+    ],
+    [
+      "817d3164-7a69-5c97-98ee-5a41d73e4990",
+      "Channel 8 - Figure 5"
+    ],
+    [
+      "039c5dcd-1c20-5eeb-928b-15d39008c866",
+      "DB25, input pads and power"
+    ],
+    [
+      "85a71c1c-2ab8-5e3f-8197-99738915df64",
+      "THAT1646P08_8ch"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
